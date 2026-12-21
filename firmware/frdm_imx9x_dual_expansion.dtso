@@ -1,0 +1,187 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * frdm_imx9x_dual_expansion.dtso — Linux Device Tree Overlay
+ * Target Hosts : NXP FRDM-IMX95 (imx95-15x15-frdm.dtb), FRDM-IMX95-PRO (imx95-19x19-frdm-pro.dtb),
+ *                and FRDM-IMX93 (imx93-11x11-frdm.dtb)
+ * Hardware     : Board 1 (Industrial Carrier, 7 sheets) + Board 2 (5 kVrms Sensor Mezzanine, 8 sheets)
+ *
+ * Compile on Debian / Linux host:
+ *   sudo apt-get install -y device-tree-compiler
+ *   dtc -@ -I dts -O dtb -o frdm_imx9x_dual_expansion.dtbo frdm_imx9x_dual_expansion.dtso
+ *
+ * Note on Host Bus Phandles:
+ *   Verify exact expansion-header phandles on your running NXP BSP image via:
+ *     ls /proc/device-tree/__symbols__ | grep -E 'vexp|lpi2c|lpspi|flexcan|lpuart'
+ *   Adjust `&lpi2c6` / `&lpspi3` below if targeting FRDM-IMX93 vs FRDM-IMX95.
+ */
+
+/dts-v1/;
+/plugin/;
+
+/* ============================================================================
+ * Fragment 0 & 1: Enable FRDM 40-Pin EXPI Header Power Regulators
+ * Stock NXP FRDM BSPs ship `reg_vexp_3v3` and `reg_vexp_5v` disabled by default.
+ * Note: Board 1 U001 (TPS22918) keeps `5V_MAIN -> VEXP_5V_SENSE` gated OFF via
+ * R001 (10k PD on AUX_PWR_EN) so enabling host VEXP_3V3/5V will not backfeed.
+ * ============================================================================ */
+&reg_vexp_3v3 {
+	regulator-boot-on;
+	regulator-always-on;
+};
+
+&reg_vexp_5v {
+	regulator-boot-on;
+	regulator-always-on;
+};
+
+/* ============================================================================
+ * Fragment 2: Shared Host I2C Bus (J001 Pin 3 = I2C_SDA, Pin 5 = I2C_SCL)
+ * Collision-free 7-bit address map:
+ *   0x20 : BLK11 PCAL6416APW (U1101, DOM_HOST) — Master Power-Enable & PG Telemetry
+ *   0x21 : BLK7  PCAL6416APW (U705,  DOM_SENS) — Isolated 4-Ch TPS2553 eFuse Manager
+ *   0x18 : BLK5  DS2482S-100 (U501,  DOM_SENS) — Isolated 1-Wire Master
+ *   0x70 : BLK4  TCA9548APWR (U403,  DOM_SENS) — Isolated 8-Ch Sensor I2C Mux
+ *   0x71 : BLK10 PCA9546APW  (U1001, DOM_HOST) — 4-Ch Fan Controller Switch -> 4x 0x4C
+ * ============================================================================ */
+&lpi2c6 {
+	#address-cells = <1>;
+	#size-cells = <0>;
+	clock-frequency = <400000>;
+	status = "okay";
+
+	/* Board 2 BLK11: Host Power-Enable & Telemetry Expander (GND_SOC) */
+	pwr_ctrl_gpio: gpio@20 {
+		compatible = "nxp,pcal6416";
+		reg = <0x20>;
+		gpio-controller;
+		#gpio-cells = <2>;
+		gpio-line-names =
+			"CAN_EN",        /* P0_0: Board 1 BLK1 UCC12050 Enable (10k PU) */
+			"RS485_EN",      /* P0_1: Board 1 BLK2 TPS22918 Enable (10k PU) */
+			"RS232_EN",      /* P0_2: Board 1 BLK3 UCC12050 Enable (10k PU) */
+			"I2C_EN",        /* P0_3: Board 2 BLK4 TPS22918 Enable (10k PU) */
+			"SPI_EN",        /* P0_4: Board 2 BLK6 TPS22918 Enable (10k PU) */
+			"PLC_EN",        /* P0_5: Board 1 BLK8 ISO1212/ISO808 Enable (10k PU) */
+			"TTL_EN",        /* P0_6: Board 2 BLK9 TPS22918 Enable (10k PU) */
+			"FAN_EN",        /* P0_7: Board 1 BLK10 TPS22918 + PCA9546A ~RESET */
+			"SENS_ISO_EN",   /* P1_0: Board 2 BLK0B SN6505B Enable (10k PU) */
+			"AUX_PWR_EN",    /* P1_1: Board 1 U001 Host 5V Gate (10k PD = OFF) */
+			"PG_5V_MAIN",    /* P1_2: Input — Board 1 LMR33630 Power-Good */
+			"PG_SENS_ISO",   /* P1_3: Input — Active-LOW 3V3_ISO_RAW PG (U053) */
+			"IGN_SENSE",     /* P1_4: Input — Board 1 9-36V DC Input Sense */
+			"BLK_FAULT_AUX", /* P1_5: Input — Auxiliary Fault Monitor */
+			"STATUS_LED",    /* P1_6: Board 2 Green Status LED (D1101) */
+			"HOST_SPARE_IO"; /* P1_7: EXPI J001 Pin 40 Spare GPIO */
+	};
+
+	/* Board 2 BLK7: Isolated Sensor Island eFuse Power Manager (GND_SENS via ISO1640) */
+	sens_efuse_gpio: gpio@21 {
+		compatible = "nxp,pcal6416";
+		reg = <0x21>;
+		gpio-controller;
+		#gpio-cells = <2>;
+		gpio-line-names =
+			"EF_EN_5V_SENS",   /* P0_0: Ch1 5V_SENS TPS2553 Enable (~324 mA, 10k PD) */
+			"EF_EN_3V3_SENS",  /* P0_1: Ch2 3V3_SENS TPS2553 Enable (~324 mA, 10k PD) */
+			"EF_EN_5V_1WIRE",  /* P0_2: Ch3 5V_1WIRE TPS2553 Enable (~167 mA, 10k PD) */
+			"EF_EN_TTL",       /* P0_3: Ch4 TTL_VCC_OUT TPS2553 Enable (~324 mA, 10k PD) */
+			"EF_nFLT_5V_SENS", /* P0_4: Input — Active-LOW Ch1 Overcurrent Fault */
+			"EF_nFLT_3V3_SENS",/* P0_5: Input — Active-LOW Ch2 Overcurrent Fault */
+			"EF_nFLT_5V_1WIRE",/* P0_6: Input — Active-LOW Ch3 Overcurrent Fault */
+			"EF_nFLT_TTL",     /* P0_7: Input — Active-LOW Ch4 Overcurrent Fault */
+			"MUX_nRST",        /* P1_0: BLK4 TCA9548A Reset (drive HIGH to enable) */
+			"TTL_IN_SEL",      /* P1_1: ISO_GPIO1 / TTL mode select */
+			"ISO_GPIO2",       /* P1_2 */
+			"ISO_GPIO3",       /* P1_3 */
+			"ISO_GPIO4",       /* P1_4 */
+			"ISO_GPIO5",       /* P1_5 */
+			"ISO_GPIO6",       /* P1_6 */
+			"ISO_GPIO7";       /* P1_7 */
+	};
+
+	/* Board 2 BLK5: Isolated 1-Wire Master (GND_SENS via ISO1640, CONFIG_W1_MASTER_DS2482) */
+	onewire_master@18 {
+		compatible = "maxim,ds2482";
+		reg = <0x18>;
+	};
+
+	/* Board 2 BLK4: 8-Channel Isolated Sensor I2C Multiplexer (GND_SENS via ISO1640) */
+	sens_i2c_mux: i2c-mux@70 {
+		compatible = "nxp,pca9548";
+		reg = <0x70>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		i2c-mux-idle-disconnect;
+
+		sens_i2c_ch0: i2c@0 { #address-cells = <1>; #size-cells = <0>; reg = <0>; };
+		sens_i2c_ch1: i2c@1 { #address-cells = <1>; #size-cells = <0>; reg = <1>; };
+		sens_i2c_ch2: i2c@2 { #address-cells = <1>; #size-cells = <0>; reg = <2>; };
+		sens_i2c_ch3: i2c@3 { #address-cells = <1>; #size-cells = <0>; reg = <3>; };
+		sens_i2c_ch4: i2c@4 { #address-cells = <1>; #size-cells = <0>; reg = <4>; };
+		sens_i2c_ch5: i2c@5 { #address-cells = <1>; #size-cells = <0>; reg = <5>; };
+		sens_i2c_ch6: i2c@6 { #address-cells = <1>; #size-cells = <0>; reg = <6>; };
+		sens_i2c_ch7: i2c@7 { #address-cells = <1>; #size-cells = <0>; reg = <7>; };
+	};
+
+	/* Board 1 BLK10: 4-Channel Host-Side Fan Controller I2C Switch (GND_SOC)
+	 * Note: EMC2101-R (0x4C) is register-compatible with LM63 (`national,lm63`) in
+	 * mainline Linux hwmon, or can be driven directly in user-space via bringup_test.py
+	 * to configure VO618A-4 optocoupler PWM inversion (0x4A POLARITY=1) & 2.9 kHz PWM.
+	 */
+	fan_i2c_mux: i2c-mux@71 {
+		compatible = "nxp,pca9546";
+		reg = <0x71>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		i2c-mux-idle-disconnect;
+
+		fan_i2c_ch0: i2c@0 {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			reg = <0>;
+			fan_ctrl_1: hwmon@4c { compatible = "national,lm63"; reg = <0x4c>; };
+		};
+		fan_i2c_ch1: i2c@1 {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			reg = <1>;
+			fan_ctrl_2: hwmon@4c { compatible = "national,lm63"; reg = <0x4c>; };
+		};
+		fan_i2c_ch2: i2c@2 {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			reg = <2>;
+			fan_ctrl_3: hwmon@4c { compatible = "national,lm63"; reg = <0x4c>; };
+		};
+		fan_i2c_ch3: i2c@3 {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			reg = <3>;
+			fan_ctrl_4: hwmon@4c { compatible = "national,lm63"; reg = <0x4c>; };
+		};
+	};
+};
+
+/* ============================================================================
+ * Fragment 3: Board 2 BLK6 — 5 kVrms Isolated Dual-CS SPI (ISO7762FDWR)
+ * Routed via R001-R005 (0R default straps) to EXPI Pins 19, 21, 23, 24 (CS0), 26 (CS1).
+ * On FRDM-IMX93 / FRDM-IMX95-PRO, ensure the base board's onboard mux selector
+ * (e.g. `pinctrl-assert-gpios` on FRDM-IMX93) routes LPSPI3 to the 40-pin header.
+ * ============================================================================ */
+&lpspi3 {
+	#address-cells = <1>;
+	#size-cells = <0>;
+	status = "okay";
+
+	iso_spi_dev0: spidev@0 {
+		compatible = "rohm,dh2228fv";
+		reg = <0>;
+		spi-max-frequency = <10000000>;
+	};
+
+	iso_spi_dev1: spidev@1 {
+		compatible = "rohm,dh2228fv";
+		reg = <1>;
+		spi-max-frequency = <10000000>;
+	};
+};
