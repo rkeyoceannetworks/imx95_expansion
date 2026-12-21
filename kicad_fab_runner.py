@@ -128,6 +128,35 @@ def resolve_projects(workspace: Optional[Path], project_dir: Optional[Path]) -> 
     return projects
 
 
+def refill_zones_via_pcbnew(pcb_path: Path, dry_run: bool = False) -> bool:
+    """
+    KiCad 9.0's `kicad-cli pcb drc` and `pcb export gerbers` do not refill zones automatically;
+    they check and plot only the `(filled_polygon ...)` data already saved in `.kicad_pcb`.
+    Use KiCad's Python `pcbnew.ZONE_FILLER` C++ binding when installed to fill & save all zones headlessly.
+    """
+    if dry_run:
+        print(f"  [ZONE-FILL] (dry-run) pcbnew.ZONE_FILLER -> {pcb_path.name}")
+        return True
+    code = (
+        "import sys, pcbnew; "
+        "b = pcbnew.LoadBoard(sys.argv[1]); "
+        "zs = b.Zones(); "
+        "ok = pcbnew.ZONE_FILLER(b).Fill(zs); "
+        "pcbnew.SaveBoard(sys.argv[1], b); "
+        "print(f'FILLED:{len(zs)}:{int(bool(ok))}')"
+    )
+    for py_exe in (sys.executable, "/usr/bin/python3"):
+        if not Path(py_exe).exists():
+            continue
+        res = subprocess.run([py_exe, "-c", code, str(pcb_path)], capture_output=True, text=True)
+        if res.returncode == 0 and "FILLED:" in res.stdout:
+            tag = [ln for ln in res.stdout.splitlines() if ln.startswith("FILLED:")][0]
+            _, n_z, ok_flag = tag.split(":")
+            print(f"  [ZONE-FILL] Refilled & saved {n_z} zones in {pcb_path.name} via native pcbnew.ZONE_FILLER (ok={ok_flag})")
+            return True
+    return False
+
+
 def probe_kicad_cli(cli_bin: Optional[str]) -> Tuple[Optional[str], str, bool]:
     """Return (resolved_path, version_str, supports_refill_zones)."""
     resolved = shutil.which(cli_bin or "kicad-cli")
@@ -187,7 +216,7 @@ def extract_cpl_from_pcb(pcb_path: Path, dnp_refs: set) -> List[Dict[str, Any]]:
     """Extract pick-and-place centroid rows directly from `.kicad_pcb` footprint blocks."""
     pcb_txt = pcb_path.read_text(encoding="utf-8")
     rows: List[Dict[str, Any]] = []
-    for m in re.finditer(r'^\s{2}\(footprint\s+"([^"]+)"', pcb_txt, re.M):
+    for m in re.finditer(r'^\s+\(footprint\s+"([^"]+)"', pcb_txt, re.M):
         fblk = _get_balanced_block(pcb_txt, m.start())
         pkg = m.group(1).split(":")[-1]
         hdr_end = len(fblk)
@@ -205,8 +234,8 @@ def extract_cpl_from_pcb(pcb_path: Path, dnp_refs: set) -> List[Dict[str, Any]]:
         fy = float(atm.group(2)) if atm else 0.0
         frot = float(atm.group(3)) if (atm and atm.group(3)) else 0.0
 
-        rm = re.search(r'\(fp_text\s+reference\s+"([^"]+)"', fblk)
-        vm = re.search(r'\(fp_text\s+value\s+"([^"]*)"', fblk)
+        rm = re.search(r'\(fp_text\s+reference\s+"([^"]+)"', fblk) or re.search(r'\(property\s+"Reference"\s+"([^"]+)"', fblk)
+        vm = re.search(r'\(fp_text\s+value\s+"([^"]*)"', fblk) or re.search(r'\(property\s+"Value"\s+"([^"]*)"', fblk)
         ref = rm.group(1) if rm else ""
         val = vm.group(1) if vm else ""
         if not ref or ref.startswith("#") or ref in dnp_refs:
@@ -378,6 +407,8 @@ def check_command(
         run_cli_cmd([cli_exe, "sch", "erc", "--format", "json", "--severity-all", "--units", "mm", "-o", str(erc_json), str(sch_path)], dry_run=dry_run)
         run_cli_cmd([cli_exe, "sch", "erc", "--format", "report", "--severity-all", "--units", "mm", "-o", str(erc_rpt), str(sch_path)], dry_run=dry_run)
 
+        if not has_refill:
+            refill_zones_via_pcbnew(pcb_path, dry_run=dry_run)
         drc_json = rep_dir / f"{proj_name}_DRC.json"
         drc_rpt = rep_dir / f"{proj_name}_DRC.rpt"
         drc_flags = ["pcb", "drc", "--severity-all", "--schematic-parity", "--units", "mm"]
@@ -440,6 +471,8 @@ def fab_command(
 
         for d in (gerb_dir, docs_dir):
             d.mkdir(parents=True, exist_ok=True)
+
+        refill_zones_via_pcbnew(pcb_path, dry_run=dry_run)
 
         # 1. 4-Layer Gerbers
         run_cli_cmd(

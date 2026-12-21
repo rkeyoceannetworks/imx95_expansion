@@ -175,7 +175,7 @@ def parse_kicad_pcb(pcb_txt: str) -> Dict[str, Any]:
 
     # 3. Footprints & Pads
     footprints: List[Dict[str, Any]] = []
-    for m in re.finditer(r'^\s{2}\(footprint\s+"([^"]+)"', pcb_txt, re.M):
+    for m in re.finditer(r'^\s+\(footprint\s+"([^"]+)"', pcb_txt, re.M):
         fblk = get_balanced_block(pcb_txt, m.start())
         lib_fp = m.group(1)
         # Footprint header sits before first (fp_ or (pad
@@ -197,6 +197,8 @@ def parse_kicad_pcb(pcb_txt: str) -> Dict[str, Any]:
             rm = re.search(r'\(property\s+"Reference"\s+"([^"]+)"', fblk)
         ref = rm.group(1) if rm else "REF?"
         vm = re.search(r'\(fp_text\s+value\s+"([^"]*)"', fblk)
+        if not vm:
+            vm = re.search(r'\(property\s+"Value"\s+"([^"]*)"', fblk)
         val = vm.group(1) if vm else ""
 
         # Note: KiCad footprint rotation angle `frot` is CCW in screen coordinates (X right, Y down):
@@ -278,15 +280,16 @@ def parse_kicad_pcb(pcb_txt: str) -> Dict[str, Any]:
     # 6. Zones (copper pours vs keepouts)
     copper_zones: List[Dict[str, Any]] = []
     keepout_zones: List[Dict[str, Any]] = []
-    for m in re.finditer(r'^\s{2}\(zone\b', pcb_txt, re.M):
+    for m in re.finditer(r'^\s+\(zone\b', pcb_txt, re.M):
         zblk = get_balanced_block(pcb_txt, m.start())
         znm = re.search(r'\(net_name\s+"([^"]*)"\)', zblk)
         zname_m = re.search(r'\(name\s+"([^"]*)"\)', zblk)
         zlyrs_m = re.search(r'\(layers?\s+([^\)]+)\)', zblk)
-        poly_m = re.search(r'\(polygon\s+\(pts([\s\S]*?)\)\s*\)', zblk)
+        pidx = zblk.find("(polygon")
         pts: List[Tuple[float, float]] = []
-        if poly_m:
-            pts = [(float(x), float(y)) for x, y in re.findall(r'\(xy\s+([\d\.\-]+)\s+([\d\.\-]+)\)', poly_m.group(1))]
+        if pidx != -1:
+            pblk = get_balanced_block(zblk, pidx)
+            pts = [(float(x), float(y)) for x, y in re.findall(r'\(xy\s+([\d\.\-]+)\s+([\d\.\-]+)\)', pblk)]
         zinfo = {
             "net": znm.group(1) if znm else "",
             "name": zname_m.group(1) if zname_m else "",
@@ -414,17 +417,6 @@ def _seg_seg_dist(
     )
 
 
-BOARD1_DOMAIN_CLASSIFIER: List[Tuple[str, Callable[[str], bool]]] = [
-    ("DOM_CAN",   lambda n: "CAN" in n and n not in ("CAN_EN", "EXPI_CAN_TX", "EXPI_CAN_RX") or n in ("Net-(L101-IN1)", "Net-(L101-IN2)", "Net-(J101-Pad2)")),
-    ("DOM_RS485", lambda n: ("485" in n and n not in ("RS485_EN", "EXPI_RS485_TX", "EXPI_RS485_RX", "EXPI_RS485_DE", "VCC_485_SW")) or n == "Net-(J201-Pad1)"),
-    ("DOM_RS232", lambda n: n in ("3V3_232", "GND_232", "ISO_TXD", "ISO_RXD", "RS232_TX_EXT", "RS232_RX_EXT") or n.startswith(("Net-(C308", "Net-(C309", "Net-(C310", "Net-(C311", "unconnected-(U303"))),
-    ("DOM_PLC",   lambda n: n in ("GND_PLC", "V_PLC_EXT", "V_PLC_PROT") or n.startswith(("PLC_DI_", "PLC_DO_", "Net-(R810", "Net-(R811", "Net-(R812", "Net-(R813")) or "SUB" in n or "U803-NC-Pad20" in n),
-    ("DOM_FAN1",  lambda n: n.startswith("FAN1_") or n == "GND_FAN1"),
-    ("DOM_FAN2",  lambda n: n.startswith("FAN2_") or n == "GND_FAN2"),
-    ("DOM_FAN3",  lambda n: n.startswith("FAN3_") or n == "GND_FAN3"),
-    ("DOM_FAN4",  lambda n: n.startswith("FAN4_") or n == "GND_FAN4"),
-]
-
 BOARD1_RULES: List[Tuple[str, str, float, str]] = [
     ("DOM_HOST", "DOM_CAN",   7.45, "5 kVrms CAN-FD Barrier (UCC12050 + ISO1042 SOIC-W, 7.50 mm pkg)"),
     ("DOM_HOST", "DOM_RS232", 7.45, "5 kVrms RS-232 Barrier (UCC12050 + ISO7721 SOIC-W, 7.50 mm pkg)"),
@@ -439,44 +431,92 @@ BOARD1_RULES: List[Tuple[str, str, float, str]] = [
     ("DOM_FAN3", "DOM_FAN4",  2.95, "Inter-Fan Ch3 <-> Ch4 Galvanic Gap"),
 ]
 
-BOARD2_SENS_NETS: Set[str] = {
-    "GND_SENS", "5V_ISO_RAW", "3V3_ISO_RAW", "5V_SENS", "3V3_SENS", "5V_1WIRE", "TTL_VCC_OUT",
-    "V_SPI_ISO", "V_BANK_A", "V_BANK_B", "V_UNREG_ISO",
-    "ISO_SDA", "ISO_SCL", "MUX_nRST", "TTL_IN_SEL", "1W_IO_PROT", "1W_DQ",
-    "Net-(R51-Pad2)", "Net-(R052-Pad2)", "Net-(T50-Pad6)", "Net-(T50-Pad4)",
-    "Net-(U705-INT)", "Net-(U705-RST)",
-    "Net-(R709-Pad1)", "Net-(R710-Pad1)", "Net-(R711-Pad1)", "Net-(R712-Pad1)",
-    "Net-(R609-Pad1)", "Net-(R610-Pad1)", "Net-(R611-Pad1)", "Net-(R612-Pad1)", "Net-(R613-Pad1)",
-    "TTL_1A_FILT", "TTL_2A_FILT", "TTL_INA_INT", "TTL_INB_INT",
-    "Net-(U902-INC)", "Net-(U902-IND)", "Net-(R908-Pad1)", "Net-(R909-Pad1)",
+BOARD2_RULES: List[Tuple[str, str, float, str]] = [
+    ("DOM_HOST", "DOM_SENS",  7.45, "5 kVrms Unified Sensor Island Barrier (T50 + U053 + ISO1640 + ISO7761 + ISO7710 + ISO7742F, 7.50 mm SOIC-W)"),
+]
+
+GND_SEED_TO_DOMAIN: Dict[str, str] = {
+    "GND_SOC":  "DOM_HOST",
+    "GND_SENS": "DOM_SENS",
+    "GND_CAN":  "DOM_CAN",
+    "GND_485":  "DOM_RS485",
+    "GND_232":  "DOM_RS232",
+    "GND_PLC":  "DOM_PLC",
+    "GND_FAN1": "DOM_FAN1",
+    "GND_FAN2": "DOM_FAN2",
+    "GND_FAN3": "DOM_FAN3",
+    "GND_FAN4": "DOM_FAN4",
 }
 
-
-def classify_net_board1(net: str) -> Optional[str]:
-    if not net or net.startswith("unconnected-"):
-        return None
-    for dom, pred in BOARD1_DOMAIN_CLASSIFIER:
-        if pred(net):
-            return dom
-    return "DOM_HOST"
+BARRIER_VALUE_TOKENS = (
+    "VO618A", "750313769", "ISO1212", "ISO808", "ISO1042",
+    "ISO77", "ISO1640", "UCC12050", "ADM2587",
+)
 
 
-def classify_net_board2(net: str) -> Optional[str]:
-    if not net or net.startswith("unconnected-"):
-        return None
-    if net in ("I2C_SDA", "I2C_SCL"):
-        return "DOM_HOST"
-    if (
-        net in BOARD2_SENS_NETS
-        or net.startswith(("I2C_SD", "I2C_SC", "EF_EN_", "EF_nFLT_", "ISO_GPIO", "SPI_EXT_", "TTL_EXT_"))
-    ):
-        return "DOM_SENS"
-    return "DOM_HOST"
+def partition_domains_graph_bfs(parsed: Dict[str, Any]) -> Tuple[Dict[str, str], List[str], List[str]]:
+    """
+    Partition every active net in a parsed .kicad_pcb into galvanic domains via
+    bipartite graph BFS seeded from ground rails (GND_SOC, GND_SENS, GND_CAN, etc.),
+    halting at galvanic barrier components (isolators, optocouplers, isolation transformers).
+    Raises RuntimeError if any non-barrier path shorts two distinct galvanic domains.
+    """
+    from collections import defaultdict, deque
+
+    barrier_refs: Set[str] = set()
+    for fp in parsed["footprints"]:
+        pnets = {p["net"] for p in fp["pads"] if p["net"] and not p["net"].startswith("unconnected-")}
+        val_up = fp["val"].upper()
+        if len(pnets & set(GND_SEED_TO_DOMAIN.keys())) >= 2 or any(tok in val_up for tok in BARRIER_VALUE_TOKENS):
+            barrier_refs.add(fp["ref"])
+
+    net_adj: Dict[str, Set[str]] = defaultdict(set)
+    all_nets: Set[str] = set()
+    for fp in parsed["footprints"]:
+        pnets = [p["net"] for p in fp["pads"] if p["net"] and not p["net"].startswith("unconnected-")]
+        all_nets.update(pnets)
+        if fp["ref"] in barrier_refs:
+            continue
+        for a in pnets:
+            for b in pnets:
+                if a != b:
+                    net_adj[a].add(b)
+
+    net_dom: Dict[str, str] = {}
+    for gnet, dname in GND_SEED_TO_DOMAIN.items():
+        if gnet not in all_nets:
+            continue
+        q = deque([gnet])
+        while q:
+            u = q.popleft()
+            if u in net_dom:
+                if net_dom[u] != dname:
+                    raise RuntimeError(
+                        f"[GALVANIC SHORT] Net '{u}' bridges {net_dom[u]} and {dname} via non-barrier components!"
+                    )
+                continue
+            net_dom[u] = dname
+            for v in net_adj[u]:
+                if v not in net_dom:
+                    q.append(v)
+
+    unclassified = sorted(all_nets - set(net_dom.keys()))
+    return net_dom, sorted(barrier_refs), unclassified
 
 
 def audit_isolation_command(pcb_path: Path, preset: str) -> None:
     parsed = parse_kicad_pcb(pcb_path.read_text(encoding="utf-8"))
-    cls_fn = classify_net_board1 if preset == "board1" else classify_net_board2
+    net_dom, barrier_refs, unclassified = partition_domains_graph_bfs(parsed)
+
+    dom_counts: Dict[str, int] = {}
+    for d in net_dom.values():
+        dom_counts[d] = dom_counts.get(d, 0) + 1
+
+    print(f"=== GALVANIC ISOLATION COPPER-TO-COPPER AUDIT: {pcb_path.name} ({preset.upper()}) ===")
+    print(f"  [GRAPH-BFS] Barrier ICs/Xfmrs ({len(barrier_refs)}): {', '.join(barrier_refs)}")
+    print(f"  [GRAPH-BFS] Partitioned {len(net_dom)} active nets ({dom_counts}); unclassified={len(unclassified)}")
+    if unclassified:
+        print(f"  [WARN] Unclassified floating nets: {unclassified}")
 
     dom_prims: Dict[str, List[Tuple[float, float, float, float, float, str]]] = {}
 
@@ -486,14 +526,13 @@ def audit_isolation_command(pcb_path: Path, preset: str) -> None:
 
     for fp in parsed["footprints"]:
         for pd in fp["pads"]:
-            dom = cls_fn(pd["net"])
+            dom = net_dom.get(pd["net"])
             if not dom:
                 continue
             tag = f"{fp['ref']}.{pd['num']}({pd['net']})"
             if pd["shape"] == "circle":
                 add_prim(dom, pd["wx"], pd["wy"], pd["wx"], pd["wy"], pd["pw"] * 0.5, tag)
             else:
-                # Exact 4-edge oriented rectangle boundary (KiCad CCW pad angle `prot`)
                 prad = math.radians(pd["prot"])
                 cp, sp = math.cos(prad), math.sin(prad)
                 hw, hh = pd["pw"] * 0.5, pd["ph"] * 0.5
@@ -508,24 +547,20 @@ def audit_isolation_command(pcb_path: Path, preset: str) -> None:
                     add_prim(dom, cx1, cy1, cx2, cy2, 0.0, tag)
 
     for x1, y1, x2, y2, w, lyr, net in parsed["segments"]:
-        add_prim(cls_fn(net), x1, y1, x2, y2, w * 0.5, f"SEG[{lyr}:{net}]")
+        add_prim(net_dom.get(net), x1, y1, x2, y2, w * 0.5, f"SEG[{lyr}:{net}]")
 
     for vx, vy, vd, vdr, net in parsed["vias"]:
-        add_prim(cls_fn(net), vx, vy, vx, vy, vd * 0.5, f"VIA[{net}]")
+        add_prim(net_dom.get(net), vx, vy, vx, vy, vd * 0.5, f"VIA[{net}]")
 
     for cz in parsed["copper_zones"]:
-        dom = cls_fn(cz["net"])
+        dom = net_dom.get(cz["net"])
         pts = cz["pts"]
         for i in range(len(pts)):
             x1, y1 = pts[i]
             x2, y2 = pts[(i + 1) % len(pts)]
             add_prim(dom, x1, y1, x2, y2, 0.0, f"ZONE[{cz['name']}:{cz['net']}]")
 
-    rules = BOARD1_RULES if preset == "board1" else [
-        ("DOM_HOST", "DOM_SENS", 6.50, "5 kVrms Unified Sensor Island Barrier (T50 + U053 + ISO1640 + ISO7741 + ISO7762)")
-    ]
-
-    print(f"=== GALVANIC ISOLATION COPPER-TO-COPPER AUDIT: {pcb_path.name} ({preset.upper()}) ===")
+    rules = BOARD1_RULES if preset == "board1" else BOARD2_RULES
     all_ok = True
     for d1, d2, min_req, desc in rules:
         p1 = dom_prims.get(d1, [])
@@ -546,7 +581,7 @@ def audit_isolation_command(pcb_path: Path, preset: str) -> None:
             f"  [{status}] {d1:9s} <-> {d2:9s} : min_gap = {best_gap:5.2f} mm "
             f"(target >= {min_req:4.2f} mm) | closest: {best_pair[0]} <-> {best_pair[1]} | {desc}"
         )
-    if not all_ok:
+    if not all_ok or unclassified:
         sys.exit(2)
 
 
@@ -628,6 +663,8 @@ def sync_hierarchy_command(project_dir: Path) -> None:
     def xf_fp(fblk: str) -> str:
         nonlocal updated_fps
         rm = re.search(r'\(fp_text\s+reference\s+"([^"]+)"', fblk)
+        if not rm:
+            rm = re.search(r'\(property\s+"Reference"\s+"([^"]+)"', fblk)
         if not rm:
             return fblk
         ref = rm.group(1)

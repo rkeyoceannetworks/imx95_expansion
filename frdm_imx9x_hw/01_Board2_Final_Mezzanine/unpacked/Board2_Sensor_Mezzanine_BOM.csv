@@ -120,74 +120,74 @@ BLK7,C724,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Ch 4 TTL_VCC
 BLK7,D704,SMF5.0A,SMF5.0A,Diode_SMD:D_SOD-123F,,Ch 4 TTL_VCC_OUT unidirectional output TVS diode
 BLK7,R708,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,Ch 4 EF_nFLT_TTL open-drain pull-up
 BLK7,R712,82k 1%,RC0603FR-0782KL,Resistor_SMD:R_0603_1608Metric,,Ch 4 current-limit setting resistor (~324 mA typ.)
-BLK4,U401,TPS22918DBVR,TPS22918DBVR,"Package_TO_SOT_SMD:SOT-23-6",,"5.5V 2A Power-Gating Load Switch for ISO1640 Host Side"
-BLK4,C401,1uF 16V,GRM188R71C105KA12D,"Capacitor_SMD:C_0603_1608Metric",,"C401 1uF 16V decoupling capacitor"
-BLK4,R401,10k,RC0603FR-0710KL,"Resistor_SMD:R_0603_1608Metric",,"R401 10k pull-up resistor"
-BLK4,C402,1uF 16V,GRM188R71C105KA12D,"Capacitor_SMD:C_0603_1608Metric",,"C402 1uF 16V decoupling capacitor"
-BLK4,C400,1nF 50V,GRM1885C1H102JA01D,"Capacitor_SMD:C_0603_1608Metric",,"U401 soft-start slew-rate capacitor (CT)"
-BLK4,C403,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C403 0.1uF HF bypass capacitor"
-BLK4,C409,1uF 16V,GRM188R71C105KA12D,"Capacitor_SMD:C_0603_1608Metric",,"C409 1uF 16V decoupling capacitor"
-BLK4,U402,ISO1640QDWRQ1,ISO1640QDWRQ1,"Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm",,"5 kVrms Hot-Swappable Bidirectional I2C Isolator (SOIC-16W)"
-BLK4,C418,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"10uF 16V X7R 0805 Bulk Decoupling Capacitor"
-BLK4,J409,V_BANK Sel,61300621121,"Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",,"2x03 2.54mm V_BANK_A (Ch 0-3) & V_BANK_B (Ch 4-7) 3.3V/5V Selector Header"
-BLK4,C419,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"10uF 16V X7R 0805 Bulk Decoupling Capacitor"
-BLK4,C404,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C404 0.1uF HF bypass capacitor"
-BLK4,C405,1uF 16V,GRM188R71C105KA12D,"Capacitor_SMD:C_0603_1608Metric",,"C405 1uF 16V decoupling capacitor"
-BLK4,C407,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"10uF 16V X7R 0805 Bulk Decoupling Capacitor"
-BLK4,C408,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"10uF 16V X7R 0805 Bulk Decoupling Capacitor"
-BLK4,U403,TCA9548APWR,TCA9548APWR,"Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm",,"8-Channel I2C/SMBus Translating Switch @ 0x70 with Active-Low Reset"
-BLK4,C406,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C406 0.1uF HF bypass capacitor"
-BLK4,R403,2.2k,RC0603FR-072K2L,"Resistor_SMD:R_0603_1608Metric",,"R403 ISO_SDA/SCL 2.2k upstream pull-up"
-BLK4,R402,2.2k,RC0603FR-072K2L,"Resistor_SMD:R_0603_1608Metric",,"R402 ISO_SDA/SCL 2.2k upstream pull-up"
-BLK4,R404,10k,RC0603FR-0710KL,"Resistor_SMD:R_0603_1608Metric",,"R404 10k pull-up resistor"
-BLK4,J401,I2C_CH0,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C410,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C410 0.1uF HF bypass capacitor"
-BLK4,R410,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R410 downstream I2C channel pull-up"
-BLK4,R411,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R411 downstream I2C channel pull-up"
-BLK4,J402,I2C_CH1,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C411,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C411 0.1uF HF bypass capacitor"
-BLK4,R412,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R412 downstream I2C channel pull-up"
-BLK4,R413,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R413 downstream I2C channel pull-up"
-BLK4,J403,I2C_CH2,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C412,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C412 0.1uF HF bypass capacitor"
-BLK4,R414,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R414 downstream I2C channel pull-up"
-BLK4,R415,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R415 downstream I2C channel pull-up"
-BLK4,J404,I2C_CH3,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C413,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C413 0.1uF HF bypass capacitor"
-BLK4,R416,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R416 downstream I2C channel pull-up"
-BLK4,R417,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R417 downstream I2C channel pull-up"
-BLK4,J405,I2C_CH4,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C414,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C414 0.1uF HF bypass capacitor"
-BLK4,R418,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R418 downstream I2C channel pull-up"
-BLK4,R419,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R419 downstream I2C channel pull-up"
-BLK4,J406,I2C_CH5,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C415,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C415 0.1uF HF bypass capacitor"
-BLK4,R420,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R420 downstream I2C channel pull-up"
-BLK4,R421,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R421 downstream I2C channel pull-up"
-BLK4,J407,I2C_CH6,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C416,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C416 0.1uF HF bypass capacitor"
-BLK4,R422,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R422 downstream I2C channel pull-up"
-BLK4,R423,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R423 downstream I2C channel pull-up"
-BLK4,J408,I2C_CH7,SM04B-SRSS-TB,"Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",,"4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port"
-BLK4,C417,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"C417 0.1uF HF bypass capacitor"
-BLK4,R424,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R424 downstream I2C channel pull-up"
-BLK4,R425,4.7k,RC0603FR-074K7L,"Resistor_SMD:R_0603_1608Metric",,"R425 downstream I2C channel pull-up"
-BLK0B,U50,SN6505BDBVR,SN6505BDBVR,"Package_TO_SOT_SMD:SOT-23-6",,"1A 420kHz Spread-Spectrum Push-Pull Transformer Driver (SENS_ISO_EN gated)"
-BLK0B,C50,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"5V_MAIN primary bulk input decoupling #1"
-BLK0B,C51,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"T50 primary center-tap bulk reservoir #2"
-BLK0B,C52,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"U50 VCC high-frequency local bypass"
-BLK0B,T50,750313769 (5kV),750313769,"Transformer_SMD:Transformer_Wurth_750313769_6Pin_9.1x12.7mm",,"5000 Vrms UL 1577 Push-Pull SMT Transformer (1:1.3, 340uH)"
-BLK0B,D50,B0520LW,B0520LW-7-F,"Diode_SMD:D_SOD-123",,"Secondary full-wave rectifier Schottky diode leg A (20V 0.5A)"
-BLK0B,D51,B0520LW,B0520LW-7-F,"Diode_SMD:D_SOD-123",,"Secondary full-wave rectifier Schottky diode leg B (20V 0.5A)"
-BLK0B,C53,22uF 16V,GRM21BR61C226ME44L,"Capacitor_SMD:C_0805_2012Metric",,"Rectified V_UNREG_ISO (~6.2V) reservoir bulk capacitor"
-BLK0B,C54,0.1uF 50V,GRM188R71H104KA93D,"Capacitor_SMD:C_0603_1608Metric",,"Rectified V_UNREG_ISO high-frequency bypass"
-BLK0B,U51,NCP1117ST50T3G,NCP1117ST50T3G,"Package_TO_SOT_SMD:SOT-223-3_TabPin2",,"20V-max Input, 1.0A Low-Dropout 5.0V Regulator -> 5V_ISO_RAW"
-BLK0B,C55,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"Regulated 5V_ISO_RAW output bulk capacitor"
-BLK0B,C56,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"Regulated 5V_ISO_RAW output HF bypass"
-BLK0B,U52,TLV75733PDBVR,TLV75733PDBVR,"Package_TO_SOT_SMD:SOT-23-5",,"1.0A Low-IQ 3.3V LDO Regulator (from 5V_ISO_RAW -> 3V3_ISO_RAW)"
-BLK0B,R51,10k,RC0603FR-0710KL,"Resistor_SMD:R_0603_1608Metric",,"U52 EN active-high pull-up to 5V_ISO_RAW"
-BLK0B,C57,10uF 16V,GRM21BR71C106KE15L,"Capacitor_SMD:C_0805_2012Metric",,"Regulated 3V3_ISO_RAW output bulk capacitor"
-BLK0B,C58,0.1uF,GRM188R71E104KA01D,"Capacitor_SMD:C_0603_1608Metric",,"Regulated 3V3_ISO_RAW output HF bypass"
+BLK4,U401,TPS22918DBVR,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,,5.5V 2A Power-Gating Load Switch for ISO1640 Host Side
+BLK4,C401,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,C401 1uF 16V decoupling capacitor
+BLK4,R401,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,R401 10k pull-up resistor
+BLK4,C402,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,C402 1uF 16V decoupling capacitor
+BLK4,C400,1nF 50V,GRM1885C1H102JA01D,Capacitor_SMD:C_0603_1608Metric,,U401 soft-start slew-rate capacitor (CT)
+BLK4,C403,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C403 0.1uF HF bypass capacitor
+BLK4,C409,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,C409 1uF 16V decoupling capacitor
+BLK4,U402,ISO1640QDWRQ1,ISO1640QDWRQ1,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm,,5 kVrms Hot-Swappable Bidirectional I2C Isolator (SOIC-16W)
+BLK4,C418,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,10uF 16V X7R 0805 Bulk Decoupling Capacitor
+BLK4,J409,V_BANK Sel,61300621121,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,2x03 2.54mm V_BANK_A (Ch 0-3) & V_BANK_B (Ch 4-7) 3.3V/5V Selector Header
+BLK4,C419,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,10uF 16V X7R 0805 Bulk Decoupling Capacitor
+BLK4,C404,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C404 0.1uF HF bypass capacitor
+BLK4,C405,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,C405 1uF 16V decoupling capacitor
+BLK4,C407,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,10uF 16V X7R 0805 Bulk Decoupling Capacitor
+BLK4,C408,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,10uF 16V X7R 0805 Bulk Decoupling Capacitor
+BLK4,U403,TCA9548APWR,TCA9548APWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,8-Channel I2C/SMBus Translating Switch @ 0x70 with Active-Low Reset
+BLK4,C406,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C406 0.1uF HF bypass capacitor
+BLK4,R403,2.2k,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,,R403 ISO_SDA/SCL 2.2k upstream pull-up
+BLK4,R402,2.2k,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,,R402 ISO_SDA/SCL 2.2k upstream pull-up
+BLK4,R404,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,R404 10k pull-up resistor
+BLK4,J401,I2C_CH0,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C410,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C410 0.1uF HF bypass capacitor
+BLK4,R410,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R410 downstream I2C channel pull-up
+BLK4,R411,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R411 downstream I2C channel pull-up
+BLK4,J402,I2C_CH1,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C411,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C411 0.1uF HF bypass capacitor
+BLK4,R412,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R412 downstream I2C channel pull-up
+BLK4,R413,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R413 downstream I2C channel pull-up
+BLK4,J403,I2C_CH2,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C412,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C412 0.1uF HF bypass capacitor
+BLK4,R414,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R414 downstream I2C channel pull-up
+BLK4,R415,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R415 downstream I2C channel pull-up
+BLK4,J404,I2C_CH3,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C413,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C413 0.1uF HF bypass capacitor
+BLK4,R416,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R416 downstream I2C channel pull-up
+BLK4,R417,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R417 downstream I2C channel pull-up
+BLK4,J405,I2C_CH4,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C414,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C414 0.1uF HF bypass capacitor
+BLK4,R418,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R418 downstream I2C channel pull-up
+BLK4,R419,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R419 downstream I2C channel pull-up
+BLK4,J406,I2C_CH5,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C415,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C415 0.1uF HF bypass capacitor
+BLK4,R420,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R420 downstream I2C channel pull-up
+BLK4,R421,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R421 downstream I2C channel pull-up
+BLK4,J407,I2C_CH6,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C416,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C416 0.1uF HF bypass capacitor
+BLK4,R422,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R422 downstream I2C channel pull-up
+BLK4,R423,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R423 downstream I2C channel pull-up
+BLK4,J408,I2C_CH7,SM04B-SRSS-TB,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,4-Pin 1.0mm Right-Angle JST-SH Qwiic/STEMMA-QT I2C Sensor Port
+BLK4,C417,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,C417 0.1uF HF bypass capacitor
+BLK4,R424,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R424 downstream I2C channel pull-up
+BLK4,R425,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,R425 downstream I2C channel pull-up
+BLK0B,U50,SN6505BDBVR,SN6505BDBVR,Package_TO_SOT_SMD:SOT-23-6,,1A 420kHz Spread-Spectrum Push-Pull Transformer Driver (SENS_ISO_EN gated)
+BLK0B,C50,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,5V_MAIN primary bulk input decoupling #1
+BLK0B,C51,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,T50 primary center-tap bulk reservoir #2
+BLK0B,C52,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U50 VCC high-frequency local bypass
+BLK0B,T50,750313769 (5kV),750313769,Transformer_SMD:Transformer_Wurth_750313769_6Pin_9.1x12.7mm,,"5000 Vrms UL 1577 Push-Pull SMT Transformer (1:1.3, 340uH)"
+BLK0B,D50,B0520LW,B0520LW-7-F,Diode_SMD:D_SOD-123,,Secondary full-wave rectifier Schottky diode leg A (20V 0.5A)
+BLK0B,D51,B0520LW,B0520LW-7-F,Diode_SMD:D_SOD-123,,Secondary full-wave rectifier Schottky diode leg B (20V 0.5A)
+BLK0B,C53,22uF 16V,GRM21BR61C226ME44L,Capacitor_SMD:C_0805_2012Metric,,Rectified V_UNREG_ISO (~6.2V) reservoir bulk capacitor
+BLK0B,C54,0.1uF 50V,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,,Rectified V_UNREG_ISO high-frequency bypass
+BLK0B,U51,NCP1117ST50T3G,NCP1117ST50T3G,Package_TO_SOT_SMD:SOT-223-3_TabPin2,,"20V-max Input, 1.0A Low-Dropout 5.0V Regulator -> 5V_ISO_RAW"
+BLK0B,C55,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Regulated 5V_ISO_RAW output bulk capacitor
+BLK0B,C56,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Regulated 5V_ISO_RAW output HF bypass
+BLK0B,U52,TLV75733PDBVR,TLV75733PDBVR,Package_TO_SOT_SMD:SOT-23-5,,1.0A Low-IQ 3.3V LDO Regulator (from 5V_ISO_RAW -> 3V3_ISO_RAW)
+BLK0B,R51,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,U52 EN active-high pull-up to 5V_ISO_RAW
+BLK0B,C57,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Regulated 3V3_ISO_RAW output bulk capacitor
+BLK0B,C58,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Regulated 3V3_ISO_RAW output HF bypass
 BLK11,U1101,PCAL6416APW,PCAL6416APW,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,,16-Bit I2C Agile I/O Expander @ 0x20 for System Power-Enable Control (<5uA)
 BLK11,C1103,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,U1101 VCC_3V3 bulk bypass
 BLK11,C1101,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U1101 Pin 2 VDD_I2C HF bypass
@@ -218,17 +218,17 @@ BLK11,R1124,1.5k,RC0603FR-071K5L,Resistor_SMD:R_0603_1608Metric,,Heartbeat LED c
 BLK11,J1103,LED Enable,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,Pull shunt for 0 uA ultra-low-power mode
 BLK11,D1101,Green LED,LTST-C191KGKT,LED_SMD:LED_0603_1608Metric,,Low-current green power-controller status LED
 BLK11,J1102,Power Telemetry,61300711121,Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical,,"7-Pin 2.54mm Power-Good, System Wake, Reset & Spare GPIO Header"
-TOP,J001,EXPI_40P_PassThru,SSQ-120-03-G-D,"Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical",,"40-Pin 2.54mm Extra-Tall Pass-Through EXPI Stacking Header (FRDM-IMX93 / 95 / 95-PRO)"
-TOP,J002,HOST_B2B_2x06,SSQ-106-03-G-D,"Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical",,"12-Pin (2x06) 2.54mm Board-to-Board Host Power (5V_MAIN) & Enable Bridge"
-TOP,R001,0R,RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",,"LPSPI3 MOSI default 0R strap (EXPI Pin 19 -> BLK 6)"
-TOP,R002,0R,RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",,"LPSPI3 MISO default 0R strap (EXPI Pin 21 -> BLK 6)"
-TOP,R003,0R,RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",,"LPSPI3 SCK default 0R strap (EXPI Pin 23 -> BLK 6)"
-TOP,R004,0R,RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",,"LPSPI3 CS0 default 0R strap (EXPI Pin 24 -> BLK 6)"
-TOP,R005,0R,RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",,"LPSPI3 CS1 default 0R strap (EXPI Pin 26 -> BLK 6)"
-TOP,R006,0R (DNP),RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",DNP,"Optional LPSPI4 SOUT fallback strap (EXPI Pin 38 -> BLK 6, DNP)"
-TOP,R007,0R (DNP),RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",DNP,"Optional LPSPI4 SIN fallback strap (EXPI Pin 35 -> BLK 6, DNP)"
-TOP,R008,0R (DNP),RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",DNP,"Optional LPSPI4 SCK fallback strap (EXPI Pin 40 -> BLK 6, DNP)"
-TOP,R009,0R (DNP),RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",DNP,"Optional LPSPI4 PCS0 fallback strap (EXPI Pin 12 -> BLK 6, DNP)"
-TOP,R010,0R (DNP),RC0603JR-070RL,"Resistor_SMD:R_0603_1608Metric",DNP,"Optional LPSPI4 PCS1 fallback strap (EXPI Pin 11 -> BLK 6, DNP)"
-TOP,U053,VO618A-4,VO618A-4X017T,"Package_DIP:SMDIP-4_W9.53mm",,"5 kVrms Isolated Power-Good Optocoupler (3V3_ISO_RAW -> active-low PG_SENS_ISO on BLK 11)"
-TOP,R052,1.5k,RC0603FR-071K5L,"Resistor_SMD:R_0603_1608Metric",,"U053 PG_SENS_ISO optocoupler LED current-limit resistor (~1.43 mA from 3V3_ISO_RAW)"
+TOP,J001,EXPI_40P_PassThru,ESQ-120-34-G-D,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,,40-Pin 2.54mm Elevated Pass-Through EXPI Socket for 16mm Standoff Stack (Samtec ESQ-120-34-G-D)
+TOP,J002,HOST_B2B_2x06,TSW-106-07-G-D,Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical,,12-Pin (2x06) 2.54mm Bottom-Mount Male B2B Pin Header Mating Down into Board 1 J002 (16mm Stack)
+TOP,R001,0R,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,,LPSPI3 MOSI default 0R strap (EXPI Pin 19 -> BLK 6)
+TOP,R002,0R,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,,LPSPI3 MISO default 0R strap (EXPI Pin 21 -> BLK 6)
+TOP,R003,0R,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,,LPSPI3 SCK default 0R strap (EXPI Pin 23 -> BLK 6)
+TOP,R004,0R,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,,LPSPI3 CS0 default 0R strap (EXPI Pin 24 -> BLK 6)
+TOP,R005,0R,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,,LPSPI3 CS1 default 0R strap (EXPI Pin 26 -> BLK 6)
+TOP,R006,0R (DNP),RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,DNP,"Optional LPSPI4 SOUT fallback strap (EXPI Pin 38 -> BLK 6, DNP)"
+TOP,R007,0R (DNP),RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,DNP,"Optional LPSPI4 SIN fallback strap (EXPI Pin 35 -> BLK 6, DNP)"
+TOP,R008,0R (DNP),RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,DNP,"Optional LPSPI4 SCK fallback strap (EXPI Pin 40 -> BLK 6, DNP)"
+TOP,R009,0R (DNP),RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,DNP,"Optional LPSPI4 PCS0 fallback strap (EXPI Pin 12 -> BLK 6, DNP)"
+TOP,R010,0R (DNP),RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,DNP,"Optional LPSPI4 PCS1 fallback strap (EXPI Pin 11 -> BLK 6, DNP)"
+TOP,U053,VO618A-4,VO618A-4X017T,Package_DIP:SMDIP-4_W9.53mm,,5 kVrms Isolated Power-Good Optocoupler (3V3_ISO_RAW -> active-low PG_SENS_ISO on BLK 11)
+TOP,R052,1.5k,RC0603FR-071K5L,Resistor_SMD:R_0603_1608Metric,,U053 PG_SENS_ISO optocoupler LED current-limit resistor (~1.43 mA from 3V3_ISO_RAW)
