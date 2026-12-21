@@ -1,0 +1,36 @@
+# ==============================================================================
+# KiCad 7 / 8 / 9 & Python Local Workspace .gitignore
+# Tracks: *.kicad_pcb, *.kicad_sch, *.kicad_pro, *.kicad_dru, *_BOM.csv, *.py, *.md, *.json
+# ==============================================================================
+
+# KiCad temporary lock, autosave, backup & local user state files
+*~
+*.lck
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+fp-info-cache
+sym-lib-table.bak
+fp-lib-table.bak
+
+# Generated fabrication, DRC/ERC report & 3D outputs (regenerate via kicad_fab_runner.py)
+fab_out/
+*.rpt
+*-erc.json
+*-drc.json
+
+# Scratch checkplots & temporary repackaged zips in repo root
+*_Live_Checkplot.png
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor metadata
+.DS_Store
+Thumbs.db
+.vscode/settings.json
