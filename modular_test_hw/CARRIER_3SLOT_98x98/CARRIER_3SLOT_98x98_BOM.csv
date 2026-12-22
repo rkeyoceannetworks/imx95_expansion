@@ -1,0 +1,33 @@
+Block,Ref,Value,MPN,Footprint,DNP,Description
+CARRIER_3SLOT,J001,Host EXPI/RPi 2x20,61304021121,Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical,,40-Pin Host Stacking Header (FRDM-i.MX9x / RPi Zero 2W; rot=270 so Pi overhangs North clear of slots)
+CARRIER_3SLOT,J002,Stack Pwr/Ctrl 2x6,61301221121,Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical,,"12-Pin Inter-Carrier Power & Control Stacking Header (3x 5V_MAIN, 3x GND_SOC, PG/EN)"
+CARRIER_3SLOT,J003,5V_HOST_TIE 1x2,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,Close shunt to tie 5V_MAIN to J001 5V; leave OPEN when Pi Zero 2W is powered via USB PWR_IN
+CARRIER_3SLOT,J_BENCH_HOST,BENCH_HOST 1x3,61300311121,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,"Host-Side External Bench Power Tap (1=5V_MAIN, 2=VCC_3V3, 3=GND_SOC)"
+CARRIER_3SLOT,J_INT_PU,INT_PU_EN 1x2,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,Close shunt to enable onboard 4.7k pull-up R1 on shared open-drain EXP_nINT
+CARRIER_3SLOT,R1,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,Selectable EXP_nINT 4.7k pull-up resistor (via J_INT_PU)
+CARRIER_3SLOT,J_SL2_CS,SL2_CS_SEL 1x3,61300311121,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,Slot 2 L3(CS) Select: 1-2 = SPI_CS1 (coexist w/ MOD01 in SL1); 2-3 = SPI_CS0 (solo BLK6)
+CARRIER_3SLOT,J_GPIO_AUX,GPIO_PATCH 1x10,61301011121,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,,"Single-Row Host GPIO/UART Patch Header (TTL_IN0/1, TTL_OUT0/1, RS232_TX/RX, SPARE, CAN/SENS/PLC_EN)"
+CARRIER_3SLOT,J_SL3_A,SL3_TXRX_SEL 2x3,61300621121,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,Slot 3 R4(TX)/R3(RX) Select: 1-3&2-4 = PLC_OUT3/2 (BLK8); 3-5&4-6 = RS232_TX/RX (BLK3)
+CARRIER_3SLOT,J_SL3_B,SL3_IN_SEL 2x3,61300621121,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,Slot 3 L1/L3 Select: 1-3&2-4 = PLC_IN0/1 (BLK8); 3-5&4-6 = TTL_IN0/1 (BLK9)
+CARRIER_3SLOT,C1,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Carrier VCC_3V3 bulk decoupling
+CARRIER_3SLOT,C2,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Carrier VCC_3V3 HF bypass
+CARRIER_3SLOT,C3,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Carrier 5V_MAIN bulk decoupling
+CARRIER_3SLOT,C4,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Carrier 5V_MAIN HF bypass
+CARRIER_3SLOT,J_SL1_L,SL1 mikroBUS+2 L,61301011821,Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical,,Slot 1 Left Female Socket 1x10 (L1-L8 std + L9=5V L10=GND keying; default MOD01_BLK1 / BLK0A)
+CARRIER_3SLOT,J_SL1_R,SL1 mikroBUS R,61300811821,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,,Slot 1 Right Female Socket 1x8 (R9-R10 solid FR-4 blocks 180 deg flip)
+CARRIER_3SLOT,J_SL2_L,SL2 mikroBUS+2 L,61301011821,Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical,,Slot 2 Left Female Socket 1x10 (SPI0 + J_SL2_CS selectable CS1/CS0; default BLK2/BLK6/BLK0B/BLK4)
+CARRIER_3SLOT,J_SL2_R,SL2 mikroBUS R,61300811821,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,,Slot 2 Right Female Socket 1x8 (RS-485 UART0 + Shared I2C1/INT)
+CARRIER_3SLOT,J_SL3_L,SL3 mikroBUS+2 L,61301011821,Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical,,Slot 3 Left Female Socket 1x10 (BLK8 PLC default; L1/L3 switchable to TTL_IN0/1 via J_SL3_B)
+CARRIER_3SLOT,J_SL3_R,SL3 mikroBUS R,61300811821,Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical,,Slot 3 Right Female Socket 1x8 (R3/R4 switchable PLC_OUT2/3 vs RS232 via J_SL3_A)
+CARRIER_3SLOT,J_ISO_1,SL1 J_ISO 1x6,61300611821,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,,"Slot 1 Isolated DOM_SENS Socket (+1.27 mm keyed offset; 3V3_S, GND_S, ISO_SCL, ISO_SDA, 5V_S, GND_S)"
+CARRIER_3SLOT,J_ISO_2,SL2 J_ISO 1x6,61300611821,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,,Slot 2 Isolated DOM_SENS Socket (bussed across all 3 slots)
+CARRIER_3SLOT,J_ISO_3,SL3 J_ISO 1x6,61300611821,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,,Slot 3 Isolated DOM_SENS Socket (bussed across all 3 slots)
+CARRIER_3SLOT,J_ISO_LINK,ISO_STACK_LINK 1x6,61300611121,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,,Carrier-to-Carrier DOM_SENS Interlink Header (connect stacked carriers via 6-pin 0.1in ribbon jumper)
+CARRIER_3SLOT,J_BENCH_ISO,BENCH_SENS_ISO 1x4,61300411121,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,"External Isolated Sensor Bench Supply Header (1=5V_SENS, 2=3V3_SENS, 3=GND_SENS, 4=GND_SENS)"
+CARRIER_3SLOT,J_ISO_PU,ISO_I2C_PU 2x2,61300421121,Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical,,Close 1-2 & 3-4 to enable 4.7k pull-ups R2/R3 on I2C_ISO when testing without BLK4
+CARRIER_3SLOT,R2,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,Selectable I2C_ISO_SCL 4.7k pull-up (via J_ISO_PU)
+CARRIER_3SLOT,R3,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,,Selectable I2C_ISO_SDA 4.7k pull-up (via J_ISO_PU)
+CARRIER_3SLOT,C5,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Isolated 3V3_SENS bus bulk decoupling
+CARRIER_3SLOT,C6,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Isolated 3V3_SENS bus HF bypass
+CARRIER_3SLOT,C7,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Isolated 5V_SENS bus bulk decoupling
+CARRIER_3SLOT,C8,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Isolated 5V_SENS bus HF bypass

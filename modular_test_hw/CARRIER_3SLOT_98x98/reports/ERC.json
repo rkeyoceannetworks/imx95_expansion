@@ -1,0 +1,555 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T11:16:03-0700",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/fde5eb12-bddb-50a0-8bc2-9d8c875d44bd",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J003 [Conn_01x02]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 0.5334
+                            },
+                            "uuid": "ab7ba8b6-6afe-5f53-8a2a-be8dd37766ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J001 [Conn_J001_2x20]",
+                            "pos": {
+                                "x": 0.6096,
+                                "y": 1.27
+                            },
+                            "uuid": "9144f08d-48d7-5f1a-9ebc-10e1d2b010f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_BENCH_HOST [Conn_BenchHost]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 0.762
+                            },
+                            "uuid": "23a38dfe-5597-5fdb-9fb4-df1fa2237cf4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_INT_PU [Conn_IntPU]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.016
+                            },
+                            "uuid": "1ad8633d-7b55-5d13-bc59-436a89c34bf9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.2192
+                            },
+                            "uuid": "652d764c-d4de-5451-89de-dd005a45f99f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.5334
+                            },
+                            "uuid": "7c6b5be1-5c26-5deb-bb0b-2a1d15064d0f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.7112
+                            },
+                            "uuid": "48a04ba2-1e34-5017-8453-c5c5243efc39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL2_CS [Conn_SL2CS]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.4478
+                            },
+                            "uuid": "a34e2476-902f-5c28-8fa0-c3c4665a8f0f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.889
+                            },
+                            "uuid": "7b4c750e-9398-50e5-a5e0-693a69e593ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.0668
+                            },
+                            "uuid": "59117895-9897-5f80-ab0a-2159a9e53591"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol H1 [MountingHole]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.4478
+                            },
+                            "uuid": "227e84c9-4537-57be-b647-5482b5fb0721"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_GPIO_AUX [Conn_Patch_1x10]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 1.905
+                            },
+                            "uuid": "920e8bbb-9c4e-5aad-8203-8408baca789f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J002 [Conn_J002_2x06]",
+                            "pos": {
+                                "x": 0.6096,
+                                "y": 2.2606
+                            },
+                            "uuid": "bcd18922-8623-5b47-b1c7-69c5d17957b6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol H2 [MountingHole]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.6256
+                            },
+                            "uuid": "edf123b4-276b-5a81-bf08-ca47a6be86e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL1_L [Slot_L_1x10]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 0.7112
+                            },
+                            "uuid": "75cc7f48-40f6-59c8-ab98-5c7a2a479e49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol H3 [MountingHole]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.8034
+                            },
+                            "uuid": "d50136ed-c358-57d1-928d-1f9e83141000"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol H4 [MountingHole]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 1.9812
+                            },
+                            "uuid": "c0c9c360-ac84-5708-8304-60ea41082a09"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL3_A [Conn_SL3A]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 2.3876
+                            },
+                            "uuid": "701bfced-ffb6-50ab-bee6-7d133715a2da"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL2_L [Slot_L_1x10]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 1.4478
+                            },
+                            "uuid": "39f246d0-3cdc-5fcc-9dcd-24008d58fcdb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL1_R [Slot_R_1x08]",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 0.7112
+                            },
+                            "uuid": "665d9390-f46a-57b8-a611-06aa406221fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL3_B [Conn_SL3B]",
+                            "pos": {
+                                "x": 1.2192,
+                                "y": 2.6924
+                            },
+                            "uuid": "e48305bd-5dba-56e4-bcb3-cd66317d829d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL2_R [Slot_R_1x08]",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 1.4478
+                            },
+                            "uuid": "1dd1c358-fb53-589e-9add-0459f623eb81"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL3_L [Slot_L_1x10]",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 2.1844
+                            },
+                            "uuid": "dabd0bd6-505d-5678-a32a-b098f9334c1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_ISO_1 [J_ISO_1x06]",
+                            "pos": {
+                                "x": 3.2512,
+                                "y": 0.7112
+                            },
+                            "uuid": "e55758f6-3776-5391-8a24-35b8c569a18a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_SL3_R [Slot_R_1x08]",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 2.1844
+                            },
+                            "uuid": "ad61eba0-b378-56f0-a987-03fcafbafedd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_ISO_2 [J_ISO_1x06]",
+                            "pos": {
+                                "x": 3.2512,
+                                "y": 1.1938
+                            },
+                            "uuid": "961dde2b-4e79-59ce-a568-5a4e4291cf74"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_ISO_3 [J_ISO_1x06]",
+                            "pos": {
+                                "x": 3.2512,
+                                "y": 1.6764
+                            },
+                            "uuid": "32c1de72-cdff-59fc-9730-a8561db7204d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_BENCH_ISO [Conn_BenchIso]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 0.7112
+                            },
+                            "uuid": "35dcd067-080e-586d-85f3-b196f266ad26"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_ISO_LINK [J_ISO_1x06]",
+                            "pos": {
+                                "x": 3.2512,
+                                "y": 2.159
+                            },
+                            "uuid": "08570e00-a534-5147-9c77-3493d2ac6546"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol J_ISO_PU [Conn_IsoPU]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 1.143
+                            },
+                            "uuid": "92d87e6e-2dac-5c59-b939-22466e17ad69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 1.4478
+                            },
+                            "uuid": "0f92e5d0-861f-5cc3-913e-6e74246c24e4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 1.6256
+                            },
+                            "uuid": "c53d16e9-853f-5501-aded-bb300e559b6f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 1.8542
+                            },
+                            "uuid": "9d51b802-7364-5f10-b8cc-65b51fb5f47b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.032
+                            },
+                            "uuid": "b7e9eee4-3f1f-5081-bed9-f48f0d1a35a9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.2098
+                            },
+                            "uuid": "be9b74db-6f01-59e9-bf7f-be0bf40f16c2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'CAR'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.3876
+                            },
+                            "uuid": "3e58827d-e8bb-51c6-bea4-d06e5cb45f03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "CARRIER_3SLOT_98x98.kicad_sch"
+}

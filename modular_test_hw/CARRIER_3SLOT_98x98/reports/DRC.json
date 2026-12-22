@@ -1,0 +1,1035 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T11:16:04-0700",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "CARRIER_3SLOT_98x98.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'PinHeader_2x20_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J001",
+                    "pos": {
+                        "x": 63.5,
+                        "y": 3.81
+                    },
+                    "uuid": "07a2ad8b-b63d-5222-803d-bd92fabbf22e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 93.345,
+                        "y": 17.78
+                    },
+                    "uuid": "097551b1-9fe1-53a3-8964-fcaafa69172b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL3_A",
+                    "pos": {
+                        "x": 63.5,
+                        "y": 19.05
+                    },
+                    "uuid": "197486e5-568b-5198-be96-b204eaa7bac0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_ISO_3",
+                    "pos": {
+                        "x": 74.295,
+                        "y": 67.31
+                    },
+                    "uuid": "1dc7276a-e9f8-5654-9252-6be9c2da9e8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL3_B",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 19.05
+                    },
+                    "uuid": "22c4287d-51fe-537e-bc84-f12e53e0e623"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x10_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL1_L",
+                    "pos": {
+                        "x": 6.985,
+                        "y": 25.4
+                    },
+                    "uuid": "23c105b3-a2cb-51f6-b857-cce8876a70a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 94.0
+                    },
+                    "uuid": "27647fb0-e987-58a6-9649-08190aba2286"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x10_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL3_L",
+                    "pos": {
+                        "x": 67.945,
+                        "y": 25.4
+                    },
+                    "uuid": "276d7bb3-a238-5f78-abe3-c0dcae9291eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x10_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL2_L",
+                    "pos": {
+                        "x": 37.465,
+                        "y": 25.4
+                    },
+                    "uuid": "29705ff6-2ce1-588f-a83a-a6364bc45309"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 86.995,
+                        "y": 17.78
+                    },
+                    "uuid": "2a4998c3-6da1-5ed3-8d1e-39990f54cbb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_ISO_2",
+                    "pos": {
+                        "x": 43.815,
+                        "y": 67.31
+                    },
+                    "uuid": "314f2fb8-79ed-506d-8f67-3e0c36595da8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 4.0
+                    },
+                    "uuid": "333581f0-c082-560a-a5d3-7c9344a8dc13"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL2_R",
+                    "pos": {
+                        "x": 60.325,
+                        "y": 25.4
+                    },
+                    "uuid": "43e0b105-4420-52b3-9138-fcea5db12e20"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL3_R",
+                    "pos": {
+                        "x": 90.805,
+                        "y": 25.4
+                    },
+                    "uuid": "46602395-6908-5f62-baae-0c61ec50bf68"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_BENCH_HOST",
+                    "pos": {
+                        "x": 12.065,
+                        "y": 17.78
+                    },
+                    "uuid": "48325437-e706-5a1d-9acb-e52c3c92de23"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 73.66,
+                        "y": 86.36
+                    },
+                    "uuid": "4bfed13c-d4d5-5bf6-8c18-9966d3ddcd46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 20.32,
+                        "y": 78.74
+                    },
+                    "uuid": "50b2f8f2-ef9b-510b-a9fe-3188e2f786bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 30.48,
+                        "y": 78.74
+                    },
+                    "uuid": "6481525b-d933-5f1d-bf70-063c1ce77d3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_ISO_PU",
+                    "pos": {
+                        "x": 72.39,
+                        "y": 92.71
+                    },
+                    "uuid": "64b1ef22-3835-58c6-8169-a4cbf0918cab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL2_CS",
+                    "pos": {
+                        "x": 27.94,
+                        "y": 17.78
+                    },
+                    "uuid": "67c19a4d-7075-539c-bca3-d0f9508beacf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 4.0
+                    },
+                    "uuid": "6c35ed37-7afa-558f-907a-c11d1235e244"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 78.74
+                    },
+                    "uuid": "70d9c42e-a7ba-5363-b0d4-d6878cbff7f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 78.74
+                    },
+                    "uuid": "7d31547a-ecaa-5dea-8951-68352ab085df"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 78.74,
+                        "y": 86.36
+                    },
+                    "uuid": "7fdbada7-b4e3-5666-8f4a-f06f081a9f9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_SL1_R",
+                    "pos": {
+                        "x": 29.845,
+                        "y": 25.4
+                    },
+                    "uuid": "8000c089-95d7-5dc6-84d3-4f6934f063fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 24.765,
+                        "y": 17.78
+                    },
+                    "uuid": "83ac07ed-79fd-5d12-8d2d-e1aaba5e23b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 83.82,
+                        "y": 17.78
+                    },
+                    "uuid": "9313dd46-a422-51b2-a019-a0ba968aa47b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x10_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_GPIO_AUX",
+                    "pos": {
+                        "x": 36.83,
+                        "y": 17.78
+                    },
+                    "uuid": "967f5c98-4fcf-512f-8c02-50716eaeef72"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 90.17,
+                        "y": 17.78
+                    },
+                    "uuid": "ac2e3162-51ec-53c8-b0c0-4b1ed3dfbae5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_INT_PU",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 16.51
+                    },
+                    "uuid": "c5ce8396-e94a-5b88-b6a0-87fc1d5d5109"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_ISO_LINK",
+                    "pos": {
+                        "x": 43.18,
+                        "y": 94.615
+                    },
+                    "uuid": "d0ba6815-88f8-5131-8200-db580d4c92c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J002",
+                    "pos": {
+                        "x": 74.93,
+                        "y": 6.35
+                    },
+                    "uuid": "d40c122f-39d7-5e07-ad90-ef0f09b6cd9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'.",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 94.0
+                    },
+                    "uuid": "d7bc061b-ac78-5c79-929e-f2486e54fc09"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_ISO_1",
+                    "pos": {
+                        "x": 13.335,
+                        "y": 67.31
+                    },
+                    "uuid": "f77a6514-d04d-5be8-9fa8-7994c1f39bcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_BENCH_ISO",
+                    "pos": {
+                        "x": 16.51,
+                        "y": 94.615
+                    },
+                    "uuid": "f7c6514a-4033-53ed-ab16-4aef65af6d24"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J003",
+                    "pos": {
+                        "x": 6.985,
+                        "y": 16.51
+                    },
+                    "uuid": "fbf8fa0e-fab4-582e-aff0-f7603f644db2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J001",
+                    "pos": {
+                        "x": 65.5,
+                        "y": 3.81
+                    },
+                    "uuid": "739f066d-db86-54e3-903e-844ac00c42c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C4",
+                    "pos": {
+                        "x": 91.345,
+                        "y": 17.78
+                    },
+                    "uuid": "7a46a020-9508-5225-b673-0aafd8c5f1d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_SL3_A",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 19.05
+                    },
+                    "uuid": "4a26b2fa-c69d-5bfd-90b5-c0811c29d0a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_ISO_3",
+                    "pos": {
+                        "x": 72.295,
+                        "y": 67.31
+                    },
+                    "uuid": "31cd0053-9271-5cfb-b6d6-c4adbebdb10c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_SL3_B",
+                    "pos": {
+                        "x": 71.66,
+                        "y": 19.05
+                    },
+                    "uuid": "b7f6c7db-c621-545e-a589-521ef40b27d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 92.0
+                    },
+                    "uuid": "9cc60ff4-b42d-583b-bf35-630a4c4dfd66"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C2",
+                    "pos": {
+                        "x": 84.995,
+                        "y": 17.78
+                    },
+                    "uuid": "c2b42aa6-20a8-503e-87fb-6ba81bcc3c92"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_ISO_2",
+                    "pos": {
+                        "x": 41.815,
+                        "y": 67.31
+                    },
+                    "uuid": "fbb2f810-ac70-54d8-95f4-4393b1ca9c75"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H1",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 2.0
+                    },
+                    "uuid": "13cfce1d-e0da-50ec-ad8a-3cba40ffeaf1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_BENCH_HOST",
+                    "pos": {
+                        "x": 10.065,
+                        "y": 17.78
+                    },
+                    "uuid": "863a187b-2f87-5c3e-8cb6-cbde0fb80011"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_SL2_CS",
+                    "pos": {
+                        "x": 25.94,
+                        "y": 17.78
+                    },
+                    "uuid": "7c2145d6-15f1-5664-bee1-d49a38e9d1c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H2",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 2.0
+                    },
+                    "uuid": "353ae6fa-cc3a-5e40-bd81-89fa79d90b74"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 22.765,
+                        "y": 17.78
+                    },
+                    "uuid": "ef7e2ac2-2631-5e09-995e-229d1a79bdc0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_GPIO_AUX",
+                    "pos": {
+                        "x": 34.83,
+                        "y": 17.78
+                    },
+                    "uuid": "89c382f6-d242-572e-a985-b79ee619e14f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C3",
+                    "pos": {
+                        "x": 88.17,
+                        "y": 17.78
+                    },
+                    "uuid": "5b391a30-a80a-5b6a-a1a8-40264d626c9d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_ISO_LINK",
+                    "pos": {
+                        "x": 41.18,
+                        "y": 94.615
+                    },
+                    "uuid": "cbca3d0b-e1df-50b5-86f3-e4e9de35c01a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J002",
+                    "pos": {
+                        "x": 72.93,
+                        "y": 6.35
+                    },
+                    "uuid": "e6ff7b76-eeb0-5c70-a7af-20ebcfa04649"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of H4",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 92.0
+                    },
+                    "uuid": "2df6eab2-6db6-5fb4-92ce-9b11749cfae3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_ISO_1",
+                    "pos": {
+                        "x": 11.335,
+                        "y": 67.31
+                    },
+                    "uuid": "1a393063-4567-5c90-ba55-17e6e2b70b58"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J_BENCH_ISO",
+                    "pos": {
+                        "x": 14.51,
+                        "y": 94.615
+                    },
+                    "uuid": "ceaaed31-c46d-5858-b063-f55258b8e717"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text '=== 8.0 mm 5 kVrms GALVANIC ISOLATION MOAT (DOM_HOST | DOM_SENS) ===' on F.Silkscreen",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 56.5
+                    },
+                    "uuid": "60eafd73-3ad7-5aab-8c23-7914e3e63cf5"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 56.5
+                    },
+                    "uuid": "9a2aa039-fff7-5522-a926-f8608d973af5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J_SL3_L",
+                    "pos": {
+                        "x": 67.945,
+                        "y": 23.4
+                    },
+                    "uuid": "306a4cff-2cad-5f5c-8446-2e7a8bbdda2a"
+                },
+                {
+                    "description": "PCB text 'SLOT 3 (PLC/RS232/TTL)' on F.Silkscreen",
+                    "pos": {
+                        "x": 79.38,
+                        "y": 23.0
+                    },
+                    "uuid": "a98746aa-a10d-5195-b198-78c9eb56aa53"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'SLOT 3 (PLC/RS232/TTL)' on F.Silkscreen",
+                    "pos": {
+                        "x": 79.38,
+                        "y": 23.0
+                    },
+                    "uuid": "a98746aa-a10d-5195-b198-78c9eb56aa53"
+                },
+                {
+                    "description": "Reference field of J_SL3_R",
+                    "pos": {
+                        "x": 90.805,
+                        "y": 23.4
+                    },
+                    "uuid": "ebf2fcab-0cf0-5ad4-afb9-271f7640eac0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'SLOT 2 (RS485/SPI0-CS1)' on F.Silkscreen",
+                    "pos": {
+                        "x": 48.9,
+                        "y": 23.0
+                    },
+                    "uuid": "62e25ef2-3fb4-50d8-a6c5-d56d63932b86"
+                },
+                {
+                    "description": "Reference field of J_SL2_L",
+                    "pos": {
+                        "x": 37.465,
+                        "y": 23.4
+                    },
+                    "uuid": "8c20dd26-a724-5614-b1c3-98f019875a72"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J_SL2_R",
+                    "pos": {
+                        "x": 60.325,
+                        "y": 23.4
+                    },
+                    "uuid": "4a21eae7-8d23-5981-a4c6-59d06877b28e"
+                },
+                {
+                    "description": "PCB text 'SLOT 2 (RS485/SPI0-CS1)' on F.Silkscreen",
+                    "pos": {
+                        "x": 48.9,
+                        "y": 23.0
+                    },
+                    "uuid": "62e25ef2-3fb4-50d8-a6c5-d56d63932b86"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J_SL1_R",
+                    "pos": {
+                        "x": 29.845,
+                        "y": 23.4
+                    },
+                    "uuid": "c72d02a4-1e99-5bc6-9b7d-f800a416004b"
+                },
+                {
+                    "description": "PCB text 'SLOT 1 (CAN/SPI0-CS0)' on F.Silkscreen",
+                    "pos": {
+                        "x": 18.42,
+                        "y": 23.0
+                    },
+                    "uuid": "f7d1dfc0-ba51-5411-98e6-7d6122d14354"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J_SL1_L",
+                    "pos": {
+                        "x": 6.985,
+                        "y": 23.4
+                    },
+                    "uuid": "c78add3e-16a1-5d72-9d26-eec824c2631b"
+                },
+                {
+                    "description": "PCB text 'SLOT 1 (CAN/SPI0-CS0)' on F.Silkscreen",
+                    "pos": {
+                        "x": 18.42,
+                        "y": 23.0
+                    },
+                    "uuid": "f7d1dfc0-ba51-5411-98e6-7d6122d14354"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J_SL2_CS",
+                    "pos": {
+                        "x": 25.94,
+                        "y": 17.78
+                    },
+                    "uuid": "7c2145d6-15f1-5664-bee1-d49a38e9d1c3"
+                },
+                {
+                    "description": "Reference field of R1",
+                    "pos": {
+                        "x": 22.765,
+                        "y": 17.78
+                    },
+                    "uuid": "ef7e2ac2-2631-5e09-995e-229d1a79bdc0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}
