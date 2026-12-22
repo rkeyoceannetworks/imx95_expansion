@@ -1,0 +1,600 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T01:38:53-0700",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/eeac2565-3df1-597e-92d9-d49aa67ebfac",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J_HOST_L [Conn_01x10]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "df83e48f-db2a-59c8-b3cd-da45df4ad3a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R106 [R]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 0.508
+                            },
+                            "uuid": "8c6b898f-2e10-5184-9577-c8acb97b90eb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R107 [R]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 0.6858
+                            },
+                            "uuid": "8a3fbd6d-5c98-5570-b768-072afb23eff3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R109 [R]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 0.8636
+                            },
+                            "uuid": "57eb2213-62e5-577d-a7a4-d692c00d89b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C111 [C]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.0414
+                            },
+                            "uuid": "ca1fafe9-c91a-538c-b687-58583cfcf22c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J_HOST_R [Conn_01x08]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.3462
+                            },
+                            "uuid": "731e562a-57e2-587d-8db6-785262ce929e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol U103 [MCP2518FD_SOIC14]",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 0.6858
+                            },
+                            "uuid": "7b851ee6-4324-5caf-bc11-1cceba269886"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C112 [C]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.2192
+                            },
+                            "uuid": "42ab8340-8494-533b-8f60-d51eaeba157c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C113 [C]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.397
+                            },
+                            "uuid": "9619e22e-a7b5-5d60-a3a8-cd8dcec499ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Footprint 'Oscillator_SMD_3225-4Pin_3.2x2.5mm' not found in library 'Oscillator'.",
+                    "items": [
+                        {
+                            "description": "Symbol Y101 [OSC_40MHz_3225]",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 1.0922
+                            },
+                            "uuid": "1b347999-5018-5af0-aeb6-b3684f2d043e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol Y101 [OSC_40MHz_3225]",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 1.0922
+                            },
+                            "uuid": "1b347999-5018-5af0-aeb6-b3684f2d043e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C110 [C]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.778
+                            },
+                            "uuid": "a9e19e2f-ac8d-5105-93f5-454f33ad46b2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R101 [R]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.6256
+                            },
+                            "uuid": "eac66a84-adcb-5eb2-9421-f8192d5bec2a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J103 [Conn_02x03]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.635
+                            },
+                            "uuid": "0810f6dd-73ea-5721-8324-0f6251c386a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C105 [C]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.8034
+                            },
+                            "uuid": "1a828b87-917e-5ee9-898f-a3b86b00e358"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C101 [C]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.9812
+                            },
+                            "uuid": "d3147c7d-1882-54d8-b083-1f6f30b887ab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J104 [Conn_UCC_EN]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.0414
+                            },
+                            "uuid": "0e79171f-a73d-52e5-9e5f-7ca47c773358"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C106 [C]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.9812
+                            },
+                            "uuid": "ae851c60-f88c-521c-9aa9-c5e7ae6d74b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C102 [C]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 2.159
+                            },
+                            "uuid": "b008890b-9cae-50db-af97-64c0c08a9265"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol D102 [BAT54WS]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.27
+                            },
+                            "uuid": "78c4a1bb-62b0-5a8e-9024-8dba4114aa34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol U101 [UCC12050DVER]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 1.778
+                            },
+                            "uuid": "a3260079-7a03-57e4-9cb3-69fb012fc396"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R102 [R]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 2.159
+                            },
+                            "uuid": "695ebb4f-8e0a-5ed8-8394-284689f3a56a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J105 [Conn_ISO_SRC]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 0.635
+                            },
+                            "uuid": "be450385-da4f-584c-ad7a-78a87855cc3f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R103 [R]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 2.3368
+                            },
+                            "uuid": "6b1d5b35-0430-531a-910b-e800a49b4b18"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J106 [Conn_BENCH_ISO]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 0.9652
+                            },
+                            "uuid": "8c98203d-88f9-55b0-aabb-381ab29b145a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C103 [C]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.27
+                            },
+                            "uuid": "d864110e-b396-5d11-b516-d430e6fdac12"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C104 [C]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.4478
+                            },
+                            "uuid": "bd461ae2-87d2-5f3f-a897-4751169d5ef5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Footprint 'SOIC-8W_7.5x5.85mm_P1.27mm' not found in library 'Package_SO'.",
+                    "items": [
+                        {
+                            "description": "Symbol U102 [ISO1042DWVR]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 2.3622
+                            },
+                            "uuid": "38f8d1e0-5056-5fff-902f-3d610f8d51bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol U102 [ISO1042DWVR]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 2.3622
+                            },
+                            "uuid": "38f8d1e0-5056-5fff-902f-3d610f8d51bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C107 [C]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.6256
+                            },
+                            "uuid": "72d2e9f0-1978-5721-b1a0-8af853f7fd00"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C108 [C]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.8034
+                            },
+                            "uuid": "4190e4b8-4595-5634-8945-8fd77c444695"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Footprint 'L_CommonMode_TDK_ACT45B' not found in library 'Inductor_SMD'.",
+                    "items": [
+                        {
+                            "description": "Symbol L101 [ACT45B_CMC]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 0.6858
+                            },
+                            "uuid": "4ac508a7-d564-5b2b-af25-4630a0d61a08"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol L101 [ACT45B_CMC]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 0.6858
+                            },
+                            "uuid": "4ac508a7-d564-5b2b-af25-4630a0d61a08"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R104 [R]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.016
+                            },
+                            "uuid": "4998799e-e863-5127-818f-1e292a51d32a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R105 [R]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.1938
+                            },
+                            "uuid": "4b79e6dd-1a57-5167-90e2-b1881be9f48d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J101 [Conn_01x02]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.4478
+                            },
+                            "uuid": "ba325142-fabe-5bf2-898e-f5026bfc0f99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C109 [C]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.7272
+                            },
+                            "uuid": "4769218f-542d-561f-884e-872c3a168925"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol D101 [PESD2CANFD24V]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 2.0066
+                            },
+                            "uuid": "66fae082-c819-5515-bd47-c63391b3aa4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J102 [MSTBA_1x03]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 2.3622
+                            },
+                            "uuid": "ef44fb96-cc72-57f5-8804-63269cac4306"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "MOD01_BLK1_CAN_FD.kicad_sch"
+}
