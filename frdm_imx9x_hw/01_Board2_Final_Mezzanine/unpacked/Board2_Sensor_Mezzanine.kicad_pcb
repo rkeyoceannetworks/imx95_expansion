@@ -9425,7 +9425,7 @@
 				)
 			)
 		)
-		(property "Value" "6-Pin TTL Field"
+		(property "Value" "MSTBA 2,5/ 6-G-5,08"
 			(at 0 16.2 0)
 			(layer "F.Fab")
 			(uuid "7c375799-113e-4637-b902-660475a41762")
@@ -22560,7 +22560,7 @@
 				)
 			)
 		)
-		(property "Value" "3-Pin 1-Wire Field"
+		(property "Value" "MSTBA 2,5/ 3-G-5,08"
 			(at 0 8.6 0)
 			(layer "F.Fab")
 			(uuid "0b024072-7aaa-4673-bb4e-076e5eb1ac09")

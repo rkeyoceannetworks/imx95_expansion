@@ -33,7 +33,7 @@ BLK9,C909,1nF 50V,GRM1885C1H102JA01D,Capacitor_SMD:C_0603_1608Metric,,TTL_EXT_IN
 BLK9,R913,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,TTL_EXT_IN1 anti-float pull-down
 BLK9,C910,1nF 50V,GRM1885C1H102JA01D,Capacitor_SMD:C_0603_1608Metric,,TTL_EXT_IN1 RC noise filter (~160kHz cutoff)
 BLK9,D901,TPD4E05U06DQAR,TPD4E05U06DQAR,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,4-Ch 0.5pF +/-12kV Contact / +/-15kV Air-Gap ESD Protection Array (USON-10)
-BLK9,J901,6-Pin TTL Field,1729160,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",,6-Pin 5.08mm 3.3V/5V Isolated TTL I/O Field Terminal Block
+BLK9,J901,"MSTBA 2,5/ 6-G-5,08",1757284,"MSTBA 2,5/ 6-G-5,08",,"Pluggable Terminal Block Header, 6-Pos, 5.08mm, Right-Angle, 12A 320V (mates w/ 1757051)"
 BLK6,U601,TPS22918DBVR,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,,5.5V 2A Power-Gating Load Switch for ISO7761 Host Side
 BLK6,R601,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,SPI_EN default-ON pull-up
 BLK6,C601,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,U601 VIN input decoupling
@@ -70,7 +70,7 @@ BLK5,U501,DS2482S-100+,DS2482S-100+,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,Hardwar
 BLK5,C501,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U501 DS2482-100 VCC local bypass
 BLK5,R501,2.2k (DNP),RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,DNP,Optional external 1-Wire pull-up for long (>10m) cables (DNP)
 BLK5,D501,DS9503P+,DS9503P+,Package_SO:TSOC-6_3.76x3.94mm_P1.27mm,,1-Wire 7.5V Snapback ESD Diode with Dual 5 Ohm Isolation Resistors (TSOC-6)
-BLK5,J501,3-Pin 1-Wire Field,1729131,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",,3-Pin 5.08mm 1-Wire Probe Terminal Block
+BLK5,J501,"MSTBA 2,5/ 3-G-5,08",1757255,"MSTBA 2,5/ 3-G-5,08",,"Pluggable Terminal Block Header, 3-Pos, 5.08mm, Right-Angle, 12A 320V (mates w/ 1757022)"
 BLK7,U707,SN74LVC1G07DBVR,SN74LVC1G07DBVR,Package_TO_SOT_SMD:SOT-23-5,,Single Non-Inverting Open-Drain Buffer for Wired-OR EXP_nINT (32mA sink)
 BLK7,R715,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,Shared EXP_nINT host bus pull-up (populate once on bus)
 BLK7,C716,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U707 SN74LVC1G07 VCC bypass
