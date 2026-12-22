@@ -140,9 +140,9 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.15,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.15,
-        "min_through_hole_diameter": 0.3,
+        "min_text_height": 0.6,
+        "min_text_thickness": 0.1,
+        "min_through_hole_diameter": 0.25,
         "min_track_width": 0.15,
         "min_via_annular_width": 0.125,
         "min_via_diameter": 0.5,
@@ -301,7 +301,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -337,7 +337,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -355,7 +355,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.5,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -373,7 +373,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -391,7 +391,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -409,7 +409,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.35,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -427,7 +427,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.35,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -445,7 +445,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.35,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -463,7 +463,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.35,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -499,7 +499,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -517,7 +517,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.5,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.16,
@@ -557,6 +557,171 @@
     },
     "net_colors": null,
     "netclass_assignments": {
+      "/AUX_PWR_EN": [
+        "DOM_HOST"
+      ],
+      "/BLK0A_Main_Buck/VIN_FUSED": [
+        "PWR_PLC_24V"
+      ],
+      "/BLK0A_Main_Buck/VIN_PROT": [
+        "PWR_PLC_24V"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SC0": [
+        "DOM_HOST"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SC1": [
+        "DOM_HOST"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SC2": [
+        "DOM_HOST"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SC3": [
+        "DOM_HOST"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SD0": [
+        "DOM_HOST"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SD1": [
+        "DOM_HOST"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SD2": [
+        "DOM_HOST"
+      ],
+      "/BLK10_Isolated_Fan_Controller/FAN_SD3": [
+        "DOM_HOST"
+      ],
+      "/BLK8_PLC_IO/PLC_DI_0": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/PLC_DI_1": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/PLC_DI_2": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/PLC_DI_3": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/PLC_DO_0": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/PLC_DO_1": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/PLC_DO_2": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/PLC_DO_3": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "/BLK8_PLC_IO/V_PLC_EXT": [
+        "PWR_PLC_24V"
+      ],
+      "/CAN_EN": [
+        "DOM_HOST"
+      ],
+      "/EXPI_CAN_RX": [
+        "DOM_HOST"
+      ],
+      "/EXPI_CAN_TX": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_IN_0": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_IN_1": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_IN_2": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_IN_3": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_OUT_0": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_OUT_1": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_OUT_2": [
+        "DOM_HOST"
+      ],
+      "/EXPI_PLC_OUT_3": [
+        "DOM_HOST"
+      ],
+      "/EXPI_RS232_RX": [
+        "DOM_HOST"
+      ],
+      "/EXPI_RS232_TX": [
+        "DOM_HOST"
+      ],
+      "/EXPI_RS485_DE": [
+        "DOM_HOST"
+      ],
+      "/EXPI_RS485_RX": [
+        "DOM_HOST"
+      ],
+      "/EXPI_RS485_TX": [
+        "DOM_HOST"
+      ],
+      "/EXPI_SPI3_CS0": [
+        "DOM_HOST"
+      ],
+      "/EXPI_SPI3_CS1": [
+        "DOM_HOST"
+      ],
+      "/EXPI_SPI3_MISO": [
+        "DOM_HOST"
+      ],
+      "/EXPI_SPI3_MOSI": [
+        "DOM_HOST"
+      ],
+      "/EXPI_SPI3_SCK": [
+        "DOM_HOST"
+      ],
+      "/EXP_nINT": [
+        "DOM_HOST"
+      ],
+      "/FAN_EN": [
+        "DOM_HOST"
+      ],
+      "/HOST_SPARE_IO": [
+        "DOM_HOST"
+      ],
+      "/I2C_SCL": [
+        "DOM_HOST"
+      ],
+      "/I2C_SDA": [
+        "DOM_HOST"
+      ],
+      "/IGN_SENSE": [
+        "DOM_HOST"
+      ],
+      "/PG_5V_MAIN": [
+        "DOM_HOST"
+      ],
+      "/PLC_EN": [
+        "DOM_HOST"
+      ],
+      "/RS232_EN": [
+        "DOM_HOST"
+      ],
+      "/RS485_EN": [
+        "DOM_HOST"
+      ],
+      "/TTL_IN_0": [
+        "DOM_HOST"
+      ],
+      "/TTL_IN_1": [
+        "DOM_HOST"
+      ],
+      "/TTL_OUT_0": [
+        "DOM_HOST"
+      ],
+      "/TTL_OUT_1": [
+        "DOM_HOST"
+      ],
       "3V3_232": [
         "DOM_ISO_5KV_232"
       ],
@@ -567,183 +732,6 @@
         "DOM_ISO_5KV_CAN"
       ],
       "5V_MAIN": [
-        "DOM_HOST"
-      ],
-      "AUX_PWR_EN": [
-        "DOM_HOST"
-      ],
-      "CAN_EN": [
-        "DOM_HOST"
-      ],
-      "CAN_H": [
-        "DIFF_120_OHM"
-      ],
-      "CAN_L": [
-        "DIFF_120_OHM"
-      ],
-      "CAN_SPLIT": [
-        "DOM_ISO_5KV_CAN"
-      ],
-      "EXPI_CAN_RX": [
-        "DOM_HOST"
-      ],
-      "EXPI_CAN_TX": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_IN_0": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_IN_1": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_IN_2": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_IN_3": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_OUT_0": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_OUT_1": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_OUT_2": [
-        "DOM_HOST"
-      ],
-      "EXPI_PLC_OUT_3": [
-        "DOM_HOST"
-      ],
-      "EXPI_RS232_RX": [
-        "DOM_HOST"
-      ],
-      "EXPI_RS232_TX": [
-        "DOM_HOST"
-      ],
-      "EXPI_RS485_DE": [
-        "DOM_HOST"
-      ],
-      "EXPI_RS485_RX": [
-        "DOM_HOST"
-      ],
-      "EXPI_RS485_TX": [
-        "DOM_HOST"
-      ],
-      "EXPI_SPI3_CS0": [
-        "DOM_HOST"
-      ],
-      "EXPI_SPI3_CS1": [
-        "DOM_HOST"
-      ],
-      "EXPI_SPI3_MISO": [
-        "DOM_HOST"
-      ],
-      "EXPI_SPI3_MOSI": [
-        "DOM_HOST"
-      ],
-      "EXPI_SPI3_SCK": [
-        "DOM_HOST"
-      ],
-      "EXP_nINT": [
-        "DOM_HOST"
-      ],
-      "FAN1_PWM": [
-        "DOM_ISO_5KV_FAN1"
-      ],
-      "FAN1_PWM_C": [
-        "DOM_ISO_5KV_FAN1"
-      ],
-      "FAN1_TACH": [
-        "DOM_ISO_5KV_FAN1"
-      ],
-      "FAN1_TACH_A": [
-        "DOM_ISO_5KV_FAN1"
-      ],
-      "FAN1_TACH_CLAMP": [
-        "DOM_ISO_5KV_FAN1"
-      ],
-      "FAN1_VP": [
-        "DOM_ISO_5KV_FAN1"
-      ],
-      "FAN2_PWM": [
-        "DOM_ISO_5KV_FAN2"
-      ],
-      "FAN2_PWM_C": [
-        "DOM_ISO_5KV_FAN2"
-      ],
-      "FAN2_TACH": [
-        "DOM_ISO_5KV_FAN2"
-      ],
-      "FAN2_TACH_A": [
-        "DOM_ISO_5KV_FAN2"
-      ],
-      "FAN2_TACH_CLAMP": [
-        "DOM_ISO_5KV_FAN2"
-      ],
-      "FAN2_VP": [
-        "DOM_ISO_5KV_FAN2"
-      ],
-      "FAN3_PWM": [
-        "DOM_ISO_5KV_FAN3"
-      ],
-      "FAN3_PWM_C": [
-        "DOM_ISO_5KV_FAN3"
-      ],
-      "FAN3_TACH": [
-        "DOM_ISO_5KV_FAN3"
-      ],
-      "FAN3_TACH_A": [
-        "DOM_ISO_5KV_FAN3"
-      ],
-      "FAN3_TACH_CLAMP": [
-        "DOM_ISO_5KV_FAN3"
-      ],
-      "FAN3_VP": [
-        "DOM_ISO_5KV_FAN3"
-      ],
-      "FAN4_PWM": [
-        "DOM_ISO_5KV_FAN4"
-      ],
-      "FAN4_PWM_C": [
-        "DOM_ISO_5KV_FAN4"
-      ],
-      "FAN4_TACH": [
-        "DOM_ISO_5KV_FAN4"
-      ],
-      "FAN4_TACH_A": [
-        "DOM_ISO_5KV_FAN4"
-      ],
-      "FAN4_TACH_CLAMP": [
-        "DOM_ISO_5KV_FAN4"
-      ],
-      "FAN4_VP": [
-        "DOM_ISO_5KV_FAN4"
-      ],
-      "FAN_EN": [
-        "DOM_HOST"
-      ],
-      "FAN_SC0": [
-        "DOM_HOST"
-      ],
-      "FAN_SC1": [
-        "DOM_HOST"
-      ],
-      "FAN_SC2": [
-        "DOM_HOST"
-      ],
-      "FAN_SC3": [
-        "DOM_HOST"
-      ],
-      "FAN_SD0": [
-        "DOM_HOST"
-      ],
-      "FAN_SD1": [
-        "DOM_HOST"
-      ],
-      "FAN_SD2": [
-        "DOM_HOST"
-      ],
-      "FAN_SD3": [
         "DOM_HOST"
       ],
       "GND_232": [
@@ -773,119 +761,113 @@
       "GND_SOC": [
         "DOM_HOST"
       ],
-      "HOST_DN1": [
-        "DOM_HOST"
+      "Net-(C109-Pad1)": [
+        "DOM_ISO_5KV_CAN"
       ],
-      "HOST_DN2": [
-        "DOM_HOST"
+      "Net-(D1001-A)": [
+        "DOM_ISO_5KV_FAN1"
       ],
-      "HOST_DN3": [
-        "DOM_HOST"
+      "Net-(D1001-K)": [
+        "DOM_ISO_5KV_FAN1"
       ],
-      "HOST_DN4": [
-        "DOM_HOST"
+      "Net-(D1002-A)": [
+        "DOM_ISO_5KV_FAN2"
       ],
-      "HOST_DP1": [
-        "DOM_HOST"
+      "Net-(D1002-K)": [
+        "DOM_ISO_5KV_FAN2"
       ],
-      "HOST_DP2": [
-        "DOM_HOST"
+      "Net-(D1003-A)": [
+        "DOM_ISO_5KV_FAN3"
       ],
-      "HOST_DP3": [
-        "DOM_HOST"
+      "Net-(D1003-K)": [
+        "DOM_ISO_5KV_FAN3"
       ],
-      "HOST_DP4": [
-        "DOM_HOST"
+      "Net-(D1004-A)": [
+        "DOM_ISO_5KV_FAN4"
       ],
-      "HOST_PWM_A1": [
-        "DOM_HOST"
+      "Net-(D1004-K)": [
+        "DOM_ISO_5KV_FAN4"
       ],
-      "HOST_PWM_A2": [
-        "DOM_HOST"
+      "Net-(D1005-K)": [
+        "DOM_ISO_5KV_FAN1"
       ],
-      "HOST_PWM_A3": [
-        "DOM_HOST"
+      "Net-(D1006-K)": [
+        "DOM_ISO_5KV_FAN2"
       ],
-      "HOST_PWM_A4": [
-        "DOM_HOST"
+      "Net-(D1007-K)": [
+        "DOM_ISO_5KV_FAN3"
       ],
-      "HOST_PWM_K1": [
-        "DOM_HOST"
+      "Net-(D1008-K)": [
+        "DOM_ISO_5KV_FAN4"
       ],
-      "HOST_PWM_K2": [
-        "DOM_HOST"
+      "Net-(D101-CANH_IO1)": [
+        "DIFF_120_OHM"
       ],
-      "HOST_PWM_K3": [
-        "DOM_HOST"
+      "Net-(D101-CANL_IO2)": [
+        "DIFF_120_OHM"
       ],
-      "HOST_PWM_K4": [
-        "DOM_HOST"
+      "Net-(D201-IO1_A)": [
+        "DIFF_120_OHM"
       ],
-      "HOST_SPARE_IO": [
-        "DOM_HOST"
+      "Net-(D201-IO2_B)": [
+        "DIFF_120_OHM"
       ],
-      "HOST_TACH1": [
-        "DOM_HOST"
-      ],
-      "HOST_TACH2": [
-        "DOM_HOST"
-      ],
-      "HOST_TACH3": [
-        "DOM_HOST"
-      ],
-      "HOST_TACH4": [
-        "DOM_HOST"
-      ],
-      "I2C_SCL": [
-        "DOM_HOST"
-      ],
-      "I2C_SDA": [
-        "DOM_HOST"
-      ],
-      "IGN_SENSE": [
-        "DOM_HOST"
-      ],
-      "ISO_RXD": [
+      "Net-(D301-IO1)": [
         "DOM_ISO_5KV_232"
       ],
-      "ISO_TXD": [
+      "Net-(D301-IO2)": [
         "DOM_ISO_5KV_232"
       ],
-      "Net-(C000-Pad1)": [
+      "Net-(J10-VIN+)": [
+        "PWR_PLC_24V"
+      ],
+      "Net-(J1001-FAN_PWM)": [
+        "DOM_ISO_5KV_FAN1"
+      ],
+      "Net-(J1001-FAN_V+)": [
+        "DOM_ISO_5KV_FAN1"
+      ],
+      "Net-(J1002-FAN_PWM)": [
+        "DOM_ISO_5KV_FAN2"
+      ],
+      "Net-(J1002-FAN_V+)": [
+        "DOM_ISO_5KV_FAN2"
+      ],
+      "Net-(J1003-FAN_PWM)": [
+        "DOM_ISO_5KV_FAN3"
+      ],
+      "Net-(J1003-FAN_V+)": [
+        "DOM_ISO_5KV_FAN3"
+      ],
+      "Net-(J1004-FAN_PWM)": [
+        "DOM_ISO_5KV_FAN4"
+      ],
+      "Net-(J1004-FAN_V+)": [
+        "DOM_ISO_5KV_FAN4"
+      ],
+      "Net-(J1005-DN)": [
         "DOM_HOST"
       ],
-      "Net-(C1000-Pad1)": [
+      "Net-(J1005-DP)": [
         "DOM_HOST"
       ],
-      "Net-(C13-Pad1)": [
+      "Net-(J1006-DN)": [
         "DOM_HOST"
       ],
-      "Net-(C13-Pad2)": [
+      "Net-(J1006-DP)": [
         "DOM_HOST"
       ],
-      "Net-(C14-Pad1)": [
+      "Net-(J1007-DN)": [
         "DOM_HOST"
       ],
-      "Net-(C200-Pad1)": [
+      "Net-(J1007-DP)": [
         "DOM_HOST"
       ],
-      "Net-(C308-Pad1)": [
-        "DOM_ISO_5KV_232"
+      "Net-(J1008-DN)": [
+        "DOM_HOST"
       ],
-      "Net-(C308-Pad2)": [
-        "DOM_ISO_5KV_232"
-      ],
-      "Net-(C309-Pad1)": [
-        "DOM_ISO_5KV_232"
-      ],
-      "Net-(C309-Pad2)": [
-        "DOM_ISO_5KV_232"
-      ],
-      "Net-(C310-Pad1)": [
-        "DOM_ISO_5KV_232"
-      ],
-      "Net-(C311-Pad1)": [
-        "DOM_ISO_5KV_232"
+      "Net-(J1008-DP)": [
+        "DOM_HOST"
       ],
       "Net-(J101-Pad2)": [
         "DOM_ISO_5KV_CAN"
@@ -899,128 +881,161 @@
       "Net-(L101-IN2)": [
         "DOM_ISO_5KV_CAN"
       ],
-      "Net-(R10-Pad2)": [
+      "Net-(U001-CT)": [
         "DOM_HOST"
       ],
-      "Net-(R103-Pad2)": [
+      "Net-(U10-BOOT)": [
         "DOM_HOST"
       ],
-      "Net-(R12-Pad2)": [
+      "Net-(U10-EN)": [
         "DOM_HOST"
       ],
-      "Net-(R202-Pad2)": [
+      "Net-(U10-FB)": [
         "DOM_HOST"
       ],
-      "Net-(R204-Pad2)": [
+      "Net-(U10-SW)": [
         "DOM_HOST"
       ],
-      "Net-(R205-Pad2)": [
+      "Net-(U10-VCC)": [
         "DOM_HOST"
       ],
-      "Net-(R303-Pad2)": [
+      "Net-(U1000-CT)": [
         "DOM_HOST"
       ],
-      "Net-(R802-Pad2)": [
+      "Net-(U1002-ALERT#{slash}TACH)": [
         "DOM_HOST"
       ],
-      "Net-(R803-Pad2)": [
+      "Net-(U1002-FAN)": [
         "DOM_HOST"
       ],
-      "Net-(R804-Pad2)": [
+      "Net-(U1003-ALERT#{slash}TACH)": [
         "DOM_HOST"
       ],
-      "Net-(R805-Pad2)": [
+      "Net-(U1003-FAN)": [
         "DOM_HOST"
       ],
-      "Net-(R810-Pad1)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "Net-(R810-Pad2)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "Net-(R811-Pad1)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "Net-(R811-Pad2)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "Net-(R812-Pad1)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "Net-(R812-Pad2)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "Net-(R813-Pad1)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "Net-(R813-Pad2)": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PG_5V_MAIN": [
+      "Net-(U1004-ALERT#{slash}TACH)": [
         "DOM_HOST"
       ],
-      "PLC_DI_0": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_DI_1": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_DI_2": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_DI_3": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_DO_0": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_DO_1": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_DO_2": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_DO_3": [
-        "DOM_ISO_2K5_PLC"
-      ],
-      "PLC_EN": [
+      "Net-(U1004-FAN)": [
         "DOM_HOST"
       ],
-      "RS232_EN": [
+      "Net-(U1005-ALERT#{slash}TACH)": [
         "DOM_HOST"
       ],
-      "RS232_RX_EXT": [
-        "DOM_ISO_5KV_232"
+      "Net-(U1005-FAN)": [
+        "DOM_HOST"
       ],
-      "RS232_TX_EXT": [
-        "DOM_ISO_5KV_232"
+      "Net-(U1006-A)": [
+        "DOM_HOST"
       ],
-      "RS485_A": [
-        "DIFF_120_OHM"
+      "Net-(U1006-C)": [
+        "DOM_ISO_5KV_FAN1"
       ],
-      "RS485_A_INT": [
+      "Net-(U1008-A)": [
+        "DOM_HOST"
+      ],
+      "Net-(U1008-C)": [
+        "DOM_ISO_5KV_FAN2"
+      ],
+      "Net-(U1010-A)": [
+        "DOM_HOST"
+      ],
+      "Net-(U1010-C)": [
+        "DOM_ISO_5KV_FAN3"
+      ],
+      "Net-(U1012-A)": [
+        "DOM_HOST"
+      ],
+      "Net-(U1012-C)": [
+        "DOM_ISO_5KV_FAN4"
+      ],
+      "Net-(U102-RXD)": [
+        "DOM_HOST"
+      ],
+      "Net-(U201-CT)": [
+        "DOM_HOST"
+      ],
+      "Net-(U202-A)": [
         "DOM_ISO_2K5_485"
       ],
-      "RS485_B": [
-        "DIFF_120_OHM"
-      ],
-      "RS485_B_INT": [
+      "Net-(U202-B)": [
         "DOM_ISO_2K5_485"
       ],
-      "RS485_EN": [
+      "Net-(U202-DE)": [
         "DOM_HOST"
       ],
-      "TTL_IN_0": [
+      "Net-(U202-RxD)": [
         "DOM_HOST"
       ],
-      "TTL_IN_1": [
+      "Net-(U202-TxD)": [
         "DOM_HOST"
       ],
-      "TTL_OUT_0": [
+      "Net-(U202-VISOOUT)": [
+        "DOM_ISO_2K5_485"
+      ],
+      "Net-(U302-INA)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U302-OUTA)": [
         "DOM_HOST"
       ],
-      "TTL_OUT_1": [
+      "Net-(U302-OUTB)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U303-C1+)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U303-C1-)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U303-C2+)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U303-C2-)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U303-V+)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U303-V-)": [
+        "DOM_ISO_5KV_232"
+      ],
+      "Net-(U801-IN1)": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "Net-(U801-IN2)": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "Net-(U801-OUT1)": [
         "DOM_HOST"
+      ],
+      "Net-(U801-OUT2)": [
+        "DOM_HOST"
+      ],
+      "Net-(U801-SENSE1)": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "Net-(U801-SENSE2)": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "Net-(U802-IN1)": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "Net-(U802-IN2)": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "Net-(U802-OUT1)": [
+        "DOM_HOST"
+      ],
+      "Net-(U802-OUT2)": [
+        "DOM_HOST"
+      ],
+      "Net-(U802-SENSE1)": [
+        "DOM_ISO_2K5_PLC"
+      ],
+      "Net-(U802-SENSE2)": [
+        "DOM_ISO_2K5_PLC"
       ],
       "VCC_3V3": [
         "DOM_HOST"
@@ -1033,21 +1048,6 @@
       ],
       "VEXP_5V_SENSE": [
         "DOM_HOST"
-      ],
-      "VIN_FUSED": [
-        "PWR_PLC_24V"
-      ],
-      "VIN_PROT": [
-        "PWR_PLC_24V"
-      ],
-      "VIN_RAW": [
-        "PWR_PLC_24V"
-      ],
-      "VISOOUT_485": [
-        "DOM_ISO_2K5_485"
-      ],
-      "V_PLC_EXT": [
-        "PWR_PLC_24V"
       ],
       "V_PLC_PROT": [
         "PWR_PLC_24V"

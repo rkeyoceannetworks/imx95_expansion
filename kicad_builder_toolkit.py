@@ -465,15 +465,16 @@ def partition_domains_graph_bfs(parsed: Dict[str, Any]) -> Tuple[Dict[str, str],
 
     barrier_refs: Set[str] = set()
     for fp in parsed["footprints"]:
-        pnets = {p["net"] for p in fp["pads"] if p["net"] and not p["net"].startswith("unconnected-")}
+        pnets = {p["net"] for p in fp["pads"] if p["net"] and "unconnected-(" not in p["net"]}
+        base_gnds = {n.split("/")[-1] for n in pnets} & set(GND_SEED_TO_DOMAIN.keys())
         val_up = fp["val"].upper()
-        if len(pnets & set(GND_SEED_TO_DOMAIN.keys())) >= 2 or any(tok in val_up for tok in BARRIER_VALUE_TOKENS):
+        if len(base_gnds) >= 2 or any(tok in val_up for tok in BARRIER_VALUE_TOKENS):
             barrier_refs.add(fp["ref"])
 
     net_adj: Dict[str, Set[str]] = defaultdict(set)
     all_nets: Set[str] = set()
     for fp in parsed["footprints"]:
-        pnets = [p["net"] for p in fp["pads"] if p["net"] and not p["net"].startswith("unconnected-")]
+        pnets = [p["net"] for p in fp["pads"] if p["net"] and "unconnected-(" not in p["net"]]
         all_nets.update(pnets)
         if fp["ref"] in barrier_refs:
             continue
@@ -484,9 +485,10 @@ def partition_domains_graph_bfs(parsed: Dict[str, Any]) -> Tuple[Dict[str, str],
 
     net_dom: Dict[str, str] = {}
     for gnet, dname in GND_SEED_TO_DOMAIN.items():
-        if gnet not in all_nets:
+        seed_matches = [n for n in all_nets if n.split("/")[-1] == gnet]
+        if not seed_matches:
             continue
-        q = deque([gnet])
+        q = deque(seed_matches)
         while q:
             u = q.popleft()
             if u in net_dom:
