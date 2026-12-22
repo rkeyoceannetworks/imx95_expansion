@@ -1,0 +1,5 @@
+(version 1)
+(rule "Galvanic_DOM_HOST_to_DOM_232"
+  (constraint clearance (min 7.45mm))
+  (condition "A.NetClass == 'DOM_HOST' && B.NetClass == 'DOM_232'")
+)

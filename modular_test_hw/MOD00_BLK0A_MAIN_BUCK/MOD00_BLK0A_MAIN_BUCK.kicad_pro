@@ -1,0 +1,100 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.25,
+        "silk_line_width": 0.12
+      },
+      "rules": {
+        "min_clearance": 0.2,
+        "min_copper_edge_clearance": 0.35,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_silk_clearance": 0.15,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.55,
+        "solder_mask_clearance": 0.0,
+        "solder_mask_min_width": 0.1
+      }
+    }
+  },
+  "meta": {
+    "filename": "MOD00_BLK0A_MAIN_BUCK.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DOM_HOST",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "netclass_assignments": {
+      "/5V_MAIN": "DOM_HOST",
+      "/BUCK_BOOT": "DOM_HOST",
+      "/BUCK_EN": "DOM_HOST",
+      "/BUCK_EN_DIODE": "DOM_HOST",
+      "/BUCK_FB": "DOM_HOST",
+      "/BUCK_SW": "DOM_HOST",
+      "/BUCK_VCC": "DOM_HOST",
+      "/GND_SOC": "DOM_HOST",
+      "/HOST_BUCK_EN": "DOM_HOST",
+      "/HOST_IGN_OUT": "DOM_HOST",
+      "/IGN_SENSE": "DOM_HOST",
+      "/PG_5V_MAIN": "DOM_HOST",
+      "/VCC_3V3": "DOM_HOST",
+      "/VIN_FUSED": "DOM_HOST",
+      "/VIN_PROT": "DOM_HOST",
+      "/VIN_RAW": "DOM_HOST",
+      "unconnected-(J_HOST_L-L3_CS-Pad3)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L4_SCK-Pad4)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L5_MISO-Pad5)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L6_MOSI-Pad6)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R2_INT-Pad2)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R3_RX-Pad3)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R4_TX-Pad4)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R5_SCL-Pad5)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R6_SDA-Pad6)": "DOM_HOST"
+    }
+  },
+  "schematic": {
+    "drawing": {
+      "default_line_thickness": 6.0
+    }
+  }
+}

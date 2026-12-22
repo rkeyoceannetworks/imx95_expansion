@@ -1,0 +1,35 @@
+Block,Ref,Value,MPN,Footprint,DNP,Description
+MOD02_BLK2,J_HOST_L,mikroBUS+2 Left,61301011121,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,,"mikroBUS+2 Left Header 1x10 (L2=RS485_DE, L7=3V3, L8/L10=GND, L9/L10 keying)"
+MOD02_BLK2,J_HOST_R,mikroBUS Right,61300811121,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,,"mikroBUS+2 Right Header 1x8 (R1=Opt 485_EN, R3=RS485_RX, R4=RS485_TX, R8=GND)"
+MOD02_BLK2,C211,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Host VCC_3V3 entry bulk capacitor
+MOD02_BLK2,J203,485_EN 1x3,61300311121,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,TPS22918 Enable: Open = Default ON (R201); 1-2 = Host R1_PWM; 2-3 = Force OFF (Bench Power)
+MOD02_BLK2,J204,ISO_3V3_SRC 1x3,61300311121,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,Isolated 3.3V Source: 1-2 = ADM2587E VISOOUT (via FB201); 2-3 = Bench J205; Open = Ammeter
+MOD02_BLK2,J205,BENCH_3V3_ISO 1x2,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,"External Isolated 3.3V Bench Input Header (1=+3V3_EXT_485, 2=GND_485)"
+MOD02_BLK2,R201,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,RS485_EN default-ON pull-up
+MOD02_BLK2,C201,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,U201 VIN bypass capacitor
+MOD02_BLK2,U201,TPS22918DBVR,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,,5.5V 2A Slew-Rate Controlled Load Switch for ADM2587E isoPower
+MOD02_BLK2,C200,1nF 50V,GRM188R71H102KA01D,Capacitor_SMD:C_0603_1608Metric,,U201 soft-start slew-rate CT capacitor
+MOD02_BLK2,C202,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,U201 VOUT bypass capacitor
+MOD02_BLK2,C203,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,,U202 VCC_LOG HF bypass capacitor
+MOD02_BLK2,C204,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U202 VCC_LOG 0.1uF bypass capacitor
+MOD02_BLK2,C205,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,U202 VCC_ISO reservoir bulk capacitor
+MOD02_BLK2,C206,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U202 VCC_ISO HF bypass capacitor
+MOD02_BLK2,R202,100R,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,,RS485_TX series damping resistor
+MOD02_BLK2,R203,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,U202 TxD idle-high pull-up
+MOD02_BLK2,R204,33R,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,,RS485_RX series damping resistor
+MOD02_BLK2,R205,100R,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,,RS485_DE series damping resistor
+MOD02_BLK2,R206,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,RS485_DE default-receive pull-down
+MOD02_BLK2,U202,ADM2587EBRWZ,ADM2587EBRWZ,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,,"2.5 kVrms Signal & Power Isolated RS-485/RS-422 Transceiver (+/-15kV ESD, SOIC-20W)"
+MOD02_BLK2,C207,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,U202 VISOOUT bulk capacitor
+MOD02_BLK2,C208,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U202 VISOOUT HF bypass capacitor
+MOD02_BLK2,FB201,600R @ 100MHz,BLM18PG601SN1D,Inductor_SMD:L_0603_1608Metric,,isoPower VISOOUT ferrite bead filter
+MOD02_BLK2,C209,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U202 VISOIN 0.1uF bypass capacitor
+MOD02_BLK2,C210,10nF,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,,U202 VISOIN 10nF HF bypass capacitor
+MOD02_BLK2,R207,560R,RC0603FR-07560RL,Resistor_SMD:R_0603_1608Metric,,RS-485 A fail-safe pull-up resistor
+MOD02_BLK2,R208,560R,RC0603FR-07560RL,Resistor_SMD:R_0603_1608Metric,,RS-485 B fail-safe pull-down resistor
+MOD02_BLK2,R209,120R 1%,ERJ-6ENF1200V,Resistor_SMD:R_0805_2012Metric,,120 Ohm RS-485 bus termination resistor (0805)
+MOD02_BLK2,J201,120R Term,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,Optional 120 Ohm RS-485 termination jumper
+MOD02_BLK2,R210,10R Pulse-Proof,ERJ-6GEYJ100V,Resistor_SMD:R_0805_2012Metric,,RS-485 A 10 Ohm surge coordination resistor
+MOD02_BLK2,R211,10R Pulse-Proof,ERJ-6GEYJ100V,Resistor_SMD:R_0805_2012Metric,,RS-485 B 10 Ohm surge coordination resistor
+MOD02_BLK2,D201,SM712-02HTG,SM712-02HTG,Package_TO_SOT_SMD:SOT-23,,Asymmetric -7V/+12V RS-485 ESD/TVS Protection Diode (SOT-23)
+MOD02_BLK2,J202,3-Pin RS-485,1757255,"Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal",,"3-Pin 5.08mm Right-Angle Pluggable RS-485 Header (Phoenix MSTBA 2,5/ 3-G-5,08)"

@@ -1,0 +1,27 @@
+Block,Ref,Value,MPN,Footprint,DNP,Description
+MOD03_BLK3,J_HOST_L,mikroBUS+2 Left,61301011121,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,,"mikroBUS+2 Left Header 1x10 (L2=232_EN, L7=3V3, L9=5V_MAIN, L8/L10=GND)"
+MOD03_BLK3,J_HOST_R,mikroBUS Right,61300811121,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,,"mikroBUS+2 Right Header 1x8 (R3=RS232_RX, R4=RS232_TX, R7=5V_MAIN, R8=GND)"
+MOD03_BLK3,C313,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,Host VCC_3V3 entry bulk capacitor
+MOD03_BLK3,J302,232_EN 1x3,61300311121,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,UCC12050 Enable: Open = Default ON (R301); 1-2 = Host L2_RST; 2-3 = Force OFF (Bench Power)
+MOD03_BLK3,J303,ISO_3V3_SRC 1x3,61300311121,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,Isolated 3.3V Source: 1-2 = UCC12050 VISO; 2-3 = External Bench J304; Open = Ammeter
+MOD03_BLK3,J304,BENCH_3V3_ISO 1x2,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,"External Isolated 3.3V Bench Supply Header (1=+3V3_EXT_232, 2=GND_232)"
+MOD03_BLK3,C301,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,U301 VINP bulk capacitor
+MOD03_BLK3,C302,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U301 VINP HF bypass capacitor
+MOD03_BLK3,C305,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U302 VCC1 HF bypass capacitor
+MOD03_BLK3,R301,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,RS232_EN default-ON pull-up
+MOD03_BLK3,R302,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,,RS232_TX idle-mark pull-up
+MOD03_BLK3,R303,33R,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,,RS232_RX series damping resistor
+MOD03_BLK3,U301,UCC12050DVER,UCC12050DVER,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm,,500mW 5kVrms Isolated DC-DC Converter (SEL=GNDS -> 5V to 3.3V Mode)
+MOD03_BLK3,U302,ISO7721DWV,ISO7721DWV,Package_SO:SOIC-8W_7.5x5.85mm_P1.27mm,,5 kVrms 100 Mbps Dual-Channel 1/1 Digital Isolator (SOIC-8W)
+MOD03_BLK3,C303,10uF 16V,GRM21BR71C106KE15L,Capacitor_SMD:C_0805_2012Metric,,U301 VISO 3.3V bulk capacitor
+MOD03_BLK3,C304,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U301 VISO HF bypass capacitor
+MOD03_BLK3,C306,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U302 VCC2 HF bypass capacitor
+MOD03_BLK3,C307,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,U302 VCC2 bulk capacitor
+MOD03_BLK3,C312,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,U303 MAX3232 VCC HF bypass capacitor
+MOD03_BLK3,U303,MAX3232EIDR,MAX3232EIDR,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,,"3.3V Dual RS-232 Line Driver/Receiver (+/-15kV ESD, SOIC-16)"
+MOD03_BLK3,C308,0.1uF 25V,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,MAX3232 C1 charge-pump flying capacitor
+MOD03_BLK3,C309,0.1uF 25V,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,MAX3232 C2 charge-pump flying capacitor
+MOD03_BLK3,C310,0.1uF 25V,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,MAX3232 V+ charge-pump storage capacitor
+MOD03_BLK3,C311,0.1uF 25V,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,MAX3232 V- charge-pump storage capacitor
+MOD03_BLK3,D301,TPD2E007DCKR,TPD2E007DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,,2-Channel +/-14V Bidirectional RS-232 ESD Protection Array (SC-70)
+MOD03_BLK3,J301,3-Pin RS-232,1757255,"Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal",,"3-Pin 5.08mm Right-Angle Pluggable RS-232 Header (Phoenix MSTBA 2,5/ 3-G-5,08)"

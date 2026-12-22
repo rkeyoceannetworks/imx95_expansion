@@ -1,0 +1,2186 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T12:29:55-0700",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "MOD02_BLK2_RS485.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C207",
+                    "pos": {
+                        "x": 26.42,
+                        "y": 43.94
+                    },
+                    "uuid": "000f9b63-cf43-5531-a5d4-fdda1477e46c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R208",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 50.8
+                    },
+                    "uuid": "016bb17e-f1e3-5642-a851-0d15d36dec13"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_HOST_R",
+                    "pos": {
+                        "x": 26.67,
+                        "y": 3.81
+                    },
+                    "uuid": "09490c76-6a39-55fd-80d2-7b0fbcce4ebc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L_0603_1608Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint FB201",
+                    "pos": {
+                        "x": 18.03,
+                        "y": 43.94
+                    },
+                    "uuid": "1ef9a1d3-ef2e-5cde-98b3-5eae2cf48270"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R204",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 17.27
+                    },
+                    "uuid": "2097fd5d-7f39-5f48-a9a6-2589005e54d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C203",
+                    "pos": {
+                        "x": 9.53,
+                        "y": 27.18
+                    },
+                    "uuid": "23bc64c6-2321-56d4-8309-c5f2ad5d4224"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R203",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 23.37
+                    },
+                    "uuid": "321d821b-2a0a-5f01-b4ee-383794577702"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J203",
+                    "pos": {
+                        "x": 16.51,
+                        "y": 8.38
+                    },
+                    "uuid": "39520826-fa90-56a3-9fcf-e82725c23688"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C211",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 4.06
+                    },
+                    "uuid": "42afc3d1-a98b-5333-bebd-7d9fac994c38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal' does not match copy in library 'Connector_Phoenix_MSTB'.",
+            "items": [
+                {
+                    "description": "Footprint J202",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 61.96
+                    },
+                    "uuid": "4b42df94-249e-5ab5-aec6-4a24188959b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R201",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 8.38
+                    },
+                    "uuid": "54586ad1-aee9-501b-8fd2-2b3ff12d0f05"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C209",
+                    "pos": {
+                        "x": 8.89,
+                        "y": 43.94
+                    },
+                    "uuid": "60847ff8-44a7-545d-aec7-89f10e854f45"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 19.69,
+                        "y": 27.18
+                    },
+                    "uuid": "611aee35-1e4b-5021-8bc1-db8e3769d1f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R211",
+                    "pos": {
+                        "x": 19.69,
+                        "y": 54.61
+                    },
+                    "uuid": "6323badd-a93f-5ca6-8c84-2d7a85692bcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R210",
+                    "pos": {
+                        "x": 13.97,
+                        "y": 54.61
+                    },
+                    "uuid": "6e635079-e850-5a3f-b31e-853124d7a78c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C210",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 43.94
+                    },
+                    "uuid": "72717560-78e2-519b-886a-be464ea52092"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0805_2012Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R209",
+                    "pos": {
+                        "x": 20.32,
+                        "y": 48.26
+                    },
+                    "uuid": "797142c1-4c5b-5e9d-bf97-3a0336d15246"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C202",
+                    "pos": {
+                        "x": 10.16,
+                        "y": 18.54
+                    },
+                    "uuid": "89b406e5-6f28-52b9-9f92-755b295f6a1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J205",
+                    "pos": {
+                        "x": 5.08,
+                        "y": 52.83
+                    },
+                    "uuid": "9465f94e-c262-5dc3-9b8a-3ca4b36e7c6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C208",
+                    "pos": {
+                        "x": 22.1,
+                        "y": 43.94
+                    },
+                    "uuid": "99f5b294-bace-5168-82bc-f61c4cd3727e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R202",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 20.32
+                    },
+                    "uuid": "a14823d0-1518-5480-9c6e-ed25fe44e49f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J204",
+                    "pos": {
+                        "x": 5.08,
+                        "y": 48.26
+                    },
+                    "uuid": "a9a50ac9-4477-5561-95fc-5865a639c941"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R207",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 47.75
+                    },
+                    "uuid": "b4d5d3fa-4306-5d74-ae0d-9cd8c5d46bfd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C205",
+                    "pos": {
+                        "x": 16.51,
+                        "y": 18.54
+                    },
+                    "uuid": "bd0fedc1-0529-5d5f-951a-32fe8d46d1a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x10_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J_HOST_L",
+                    "pos": {
+                        "x": 3.81,
+                        "y": 3.81
+                    },
+                    "uuid": "c59eac32-d521-50e0-bc7b-7cbc2c7c3409"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C201",
+                    "pos": {
+                        "x": 17.78,
+                        "y": 4.06
+                    },
+                    "uuid": "c695bbc6-a934-5809-8954-d2c1a3da3e82"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-23' does not match copy in library 'Package_TO_SOT_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D201",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 54.86
+                    },
+                    "uuid": "d0fed861-53ff-57e9-adc1-8770c9977ee8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R205",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 22.86
+                    },
+                    "uuid": "d819327f-e4a5-55b4-a4dc-39ff71bed7ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOT-23-6' does not match copy in library 'Package_TO_SOT_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint U201",
+                    "pos": {
+                        "x": 11.43,
+                        "y": 13.46
+                    },
+                    "uuid": "d9140fd3-3bad-51a8-b564-495239acfc3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOIC-20W_7.5x12.8mm_P1.27mm' does not match copy in library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint U202",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 35.56
+                    },
+                    "uuid": "e0d1b6f5-e300-53f5-a91a-3ac5f93081f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C204",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 27.18
+                    },
+                    "uuid": "e91f82c8-df80-51be-982a-ea6f1712f0fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C200",
+                    "pos": {
+                        "x": 17.78,
+                        "y": 13.46
+                    },
+                    "uuid": "eabbbc6e-f450-567d-b14d-dfb99d13c6ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint R206",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 22.86
+                    },
+                    "uuid": "f03aae55-0bfd-577f-bc80-0e76beb957ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.",
+            "items": [
+                {
+                    "description": "Footprint J201",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 49.53
+                    },
+                    "uuid": "f0684fa6-b008-5235-b6d7-ccd12399c184"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C207",
+                    "pos": {
+                        "x": 26.42,
+                        "y": 42.215
+                    },
+                    "uuid": "ebf1834d-261b-5c5c-8b1b-e6d0700d7491"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R208",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 49.275
+                    },
+                    "uuid": "edd1ee3a-9c7e-5507-8fec-e359f619ffb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of FB201",
+                    "pos": {
+                        "x": 18.03,
+                        "y": 42.415
+                    },
+                    "uuid": "9be470bb-946b-5271-af7a-5684a0e337f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R204",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 15.745
+                    },
+                    "uuid": "a10b01dc-172d-5c05-93ea-8aff37b932d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C203",
+                    "pos": {
+                        "x": 9.53,
+                        "y": 25.655
+                    },
+                    "uuid": "9fab3112-3ea4-5c42-a14e-0215bc72ab02"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R203",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 21.845
+                    },
+                    "uuid": "ee9f2a42-f386-51ce-9833-c68933eb0412"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C211",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 2.335
+                    },
+                    "uuid": "60856722-6239-5a95-a522-e3bc28770692"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J202",
+                    "pos": {
+                        "x": 23.89,
+                        "y": 61.96
+                    },
+                    "uuid": "ec4c322d-71be-5f24-8f95-7e64ffda2cd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R201",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 6.855
+                    },
+                    "uuid": "8a1e075e-e26b-5c41-a12c-53f86240a08e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C209",
+                    "pos": {
+                        "x": 8.89,
+                        "y": 42.415
+                    },
+                    "uuid": "d3a8f5ec-86b8-5960-aaf9-584b1583540e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C206",
+                    "pos": {
+                        "x": 19.69,
+                        "y": 25.655
+                    },
+                    "uuid": "a2163108-000e-55f4-8ecc-444b87d557cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R211",
+                    "pos": {
+                        "x": 19.69,
+                        "y": 52.885
+                    },
+                    "uuid": "d315a305-82ec-5d25-949d-b04964715172"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R210",
+                    "pos": {
+                        "x": 13.97,
+                        "y": 52.885
+                    },
+                    "uuid": "2e172fbe-6758-5cbb-8842-ea7f4cf87487"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C210",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 42.415
+                    },
+                    "uuid": "a67de791-69ce-5607-bac6-36875d76f0f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R209",
+                    "pos": {
+                        "x": 20.32,
+                        "y": 46.535
+                    },
+                    "uuid": "c68e4c31-3764-5584-a0fb-31c3cea63d07"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C202",
+                    "pos": {
+                        "x": 10.16,
+                        "y": 17.015
+                    },
+                    "uuid": "88ae06f5-371a-53d5-933d-a1e68f74f4bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C208",
+                    "pos": {
+                        "x": 22.1,
+                        "y": 42.415
+                    },
+                    "uuid": "104f0b4a-2cff-5a08-b133-703f985c834e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R202",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 18.795
+                    },
+                    "uuid": "274a4906-5b21-5892-968f-33ce129e97f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R207",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 46.225
+                    },
+                    "uuid": "df5a4c78-21a9-53dd-bf03-0b4d92c82308"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C205",
+                    "pos": {
+                        "x": 16.51,
+                        "y": 16.815
+                    },
+                    "uuid": "71150a20-7a67-54b2-82ca-10ed15f25e24"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C201",
+                    "pos": {
+                        "x": 17.78,
+                        "y": 2.535
+                    },
+                    "uuid": "b09eb0d7-510e-5473-b243-b6fd467b173a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D201",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 52.31
+                    },
+                    "uuid": "e19ffd34-51b1-507f-bb84-68b1fe63f42e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R205",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 21.335
+                    },
+                    "uuid": "db7ccabf-a9c6-5f81-9fbc-5287d6dc7aa1"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U201",
+                    "pos": {
+                        "x": 11.43,
+                        "y": 10.96
+                    },
+                    "uuid": "46ff9e3f-4f8a-54de-8cac-4e08c9b8feb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U202",
+                    "pos": {
+                        "x": 22.74,
+                        "y": 35.56
+                    },
+                    "uuid": "9e0107e3-38e2-5db9-a4a9-28f73303c5dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C204",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 25.655
+                    },
+                    "uuid": "60311562-1023-5e4b-b6b0-5af84ba12f14"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C200",
+                    "pos": {
+                        "x": 17.78,
+                        "y": 11.935
+                    },
+                    "uuid": "273dee02-c88e-5cf3-9e62-bbd022b7b550"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R206",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 21.335
+                    },
+                    "uuid": "d1ab4493-f22f-5afb-86a3-b2bb3dab1a5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J201",
+                    "pos": {
+                        "x": 23.05,
+                        "y": 49.53
+                    },
+                    "uuid": "3af4bb74-e7bf-5fb7-a4f0-3faafdd56bc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C207 on F.Silkscreen",
+                    "pos": {
+                        "x": 25.3,
+                        "y": 43.195
+                    },
+                    "uuid": "b29ffafd-0816-5cc7-943c-af1816e1af9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R208",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 49.275
+                    },
+                    "uuid": "edd1ee3a-9c7e-5507-8fec-e359f619ffb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R208 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.69,
+                        "y": 50.28
+                    },
+                    "uuid": "e69fb66f-7e48-5cfa-a495-0d00e3a71fb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of FB201 on F.Silkscreen",
+                    "pos": {
+                        "x": 17.11,
+                        "y": 43.42
+                    },
+                    "uuid": "95a49b1e-f500-5b41-8796-32901763d4cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R204 on F.Silkscreen",
+                    "pos": {
+                        "x": 20.67,
+                        "y": 16.75
+                    },
+                    "uuid": "5361554c-f596-536b-9d04-3cfaced3bdba"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C203 on F.Silkscreen",
+                    "pos": {
+                        "x": 8.61,
+                        "y": 26.66
+                    },
+                    "uuid": "306cc7a2-de46-5ca2-99c3-d6892c6e3cb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R203",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 21.845
+                    },
+                    "uuid": "ee9f2a42-f386-51ce-9833-c68933eb0412"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R203 on F.Silkscreen",
+                    "pos": {
+                        "x": 20.67,
+                        "y": 22.85
+                    },
+                    "uuid": "b43ccf20-eb52-5cec-a169-e0dab966e20d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J203",
+                    "pos": {
+                        "x": 14.51,
+                        "y": 8.38
+                    },
+                    "uuid": "f57a8d2d-511d-571e-8837-d4bb89226e8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C211 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.68,
+                        "y": 3.315
+                    },
+                    "uuid": "5eadba37-edf3-5297-ae66-eacdb9e35c3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of J202 on F.Silkscreen",
+                    "pos": {
+                        "x": 21.32,
+                        "y": 60.96
+                    },
+                    "uuid": "c7af8a6f-dcf4-5c0c-9516-8de35cc20774"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R201 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.88,
+                        "y": 7.86
+                    },
+                    "uuid": "4effdd8e-f399-5dd1-baea-1c21b6d8475d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C209 on F.Silkscreen",
+                    "pos": {
+                        "x": 7.97,
+                        "y": 43.42
+                    },
+                    "uuid": "2742bf71-cb08-50b6-9116-914b73f2c357"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C206 on F.Silkscreen",
+                    "pos": {
+                        "x": 18.77,
+                        "y": 26.66
+                    },
+                    "uuid": "786d0b69-653e-5f34-b5c4-b2fb700960f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R211 on F.Silkscreen",
+                    "pos": {
+                        "x": 18.57,
+                        "y": 53.865
+                    },
+                    "uuid": "7f3241dc-ddcc-5746-856b-d1c9e3c41d7a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R210 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.85,
+                        "y": 53.865
+                    },
+                    "uuid": "47119083-8532-508a-9b7e-d2b2917ea313"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C210 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.54,
+                        "y": 43.42
+                    },
+                    "uuid": "ac286c49-4d79-54f5-86f4-32a39fbf5d25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R209 on F.Silkscreen",
+                    "pos": {
+                        "x": 19.2,
+                        "y": 47.515
+                    },
+                    "uuid": "868c7f5e-c8c2-5f0a-9f09-28bb063e3ca2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C202 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.24,
+                        "y": 18.02
+                    },
+                    "uuid": "2ee37b50-2d5b-5173-b307-997622c18e93"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J205",
+                    "pos": {
+                        "x": 3.08,
+                        "y": 52.83
+                    },
+                    "uuid": "93e42249-dd0a-5b30-86a6-fb1c61e352c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C208 on F.Silkscreen",
+                    "pos": {
+                        "x": 21.18,
+                        "y": 43.42
+                    },
+                    "uuid": "83249e7c-8c01-50f5-b8fe-bab8421230cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R202 on F.Silkscreen",
+                    "pos": {
+                        "x": 20.67,
+                        "y": 19.8
+                    },
+                    "uuid": "528a5ac5-1c5c-563b-aef8-d1be5015137f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J204",
+                    "pos": {
+                        "x": 3.08,
+                        "y": 48.26
+                    },
+                    "uuid": "0048ab40-bc70-586f-8f45-1ff699cdd2e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R207",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 46.225
+                    },
+                    "uuid": "df5a4c78-21a9-53dd-bf03-0b4d92c82308"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R207 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.69,
+                        "y": 47.23
+                    },
+                    "uuid": "9a9d00b7-8739-5c71-9e7f-a8b8854c27fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C205 on F.Silkscreen",
+                    "pos": {
+                        "x": 15.39,
+                        "y": 17.795
+                    },
+                    "uuid": "ce911895-31c7-5cb0-ae21-ed0cba344952"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C201 on F.Silkscreen",
+                    "pos": {
+                        "x": 16.86,
+                        "y": 3.54
+                    },
+                    "uuid": "5f5e8103-3fac-5bb7-9b1f-ef1d2f95989b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of D201 on F.Silkscreen",
+                    "pos": {
+                        "x": 24.58,
+                        "y": 53.29
+                    },
+                    "uuid": "c4cd3e34-7ffe-5d63-830b-041d33aae3b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R205 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.88,
+                        "y": 22.34
+                    },
+                    "uuid": "5ba8e375-109b-565b-aad4-c1bbbd2234bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of U201 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.51,
+                        "y": 11.89
+                    },
+                    "uuid": "98a9a591-69cd-520f-9454-e51ca3c70f14"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of U202 on F.Silkscreen",
+                    "pos": {
+                        "x": 21.76,
+                        "y": 31.69
+                    },
+                    "uuid": "ccb849f2-078f-5423-afd2-a7b723ab76de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C204 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.69,
+                        "y": 26.66
+                    },
+                    "uuid": "ed73933b-f3c4-5b0f-b253-456982560905"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of C200 on F.Silkscreen",
+                    "pos": {
+                        "x": 16.86,
+                        "y": 12.94
+                    },
+                    "uuid": "b8825bd3-01dd-5b7b-918d-bd9146a071ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of R206",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 21.335
+                    },
+                    "uuid": "d1ab4493-f22f-5afb-86a3-b2bb3dab1a5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of R206 on F.Silkscreen",
+                    "pos": {
+                        "x": 15.08,
+                        "y": 22.34
+                    },
+                    "uuid": "1d015627-d028-5700-99b8-c665f9e7ed1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Circle of J201 on F.Silkscreen",
+                    "pos": {
+                        "x": 24.4,
+                        "y": 50.8
+                    },
+                    "uuid": "f244b170-079c-50e3-8ee5-eb397a43b07a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MOD02 BLK2 ISO RS-485 v1.0' on F.Silkscreen",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 1.6
+                    },
+                    "uuid": "14704b34-549f-5848-b680-29f336e2b9bd"
+                },
+                {
+                    "description": "Reference field of J_HOST_L",
+                    "pos": {
+                        "x": 3.81,
+                        "y": 1.81
+                    },
+                    "uuid": "8bc17255-adac-508f-8d86-2797a8764b71"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MOD02 BLK2 ISO RS-485 v1.0' on F.Silkscreen",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 1.6
+                    },
+                    "uuid": "14704b34-549f-5848-b680-29f336e2b9bd"
+                },
+                {
+                    "description": "Reference field of C211",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 2.335
+                    },
+                    "uuid": "60856722-6239-5a95-a522-e3bc28770692"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1067 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of C211 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.68,
+                        "y": 3.315
+                    },
+                    "uuid": "5eadba37-edf3-5297-ae66-eacdb9e35c3b"
+                },
+                {
+                    "description": "Reference field of C211",
+                    "pos": {
+                        "x": 10.8,
+                        "y": 2.335
+                    },
+                    "uuid": "60856722-6239-5a95-a522-e3bc28770692"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MOD02 BLK2 ISO RS-485 v1.0' on F.Silkscreen",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 1.6
+                    },
+                    "uuid": "14704b34-549f-5848-b680-29f336e2b9bd"
+                },
+                {
+                    "description": "Reference field of C201",
+                    "pos": {
+                        "x": 17.78,
+                        "y": 2.535
+                    },
+                    "uuid": "b09eb0d7-510e-5473-b243-b6fd467b173a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1104 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'MOD02 BLK2 ISO RS-485 v1.0' on F.Silkscreen",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 1.6
+                    },
+                    "uuid": "14704b34-549f-5848-b680-29f336e2b9bd"
+                },
+                {
+                    "description": "Reference field of J_HOST_R",
+                    "pos": {
+                        "x": 26.67,
+                        "y": 1.81
+                    },
+                    "uuid": "7f1addc1-8699-5f47-97a8-965aeb942e4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1317 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of C201 on F.Silkscreen",
+                    "pos": {
+                        "x": 16.86,
+                        "y": 3.54
+                    },
+                    "uuid": "5f5e8103-3fac-5bb7-9b1f-ef1d2f95989b"
+                },
+                {
+                    "description": "Reference field of C201",
+                    "pos": {
+                        "x": 17.78,
+                        "y": 2.535
+                    },
+                    "uuid": "b09eb0d7-510e-5473-b243-b6fd467b173a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U201",
+                    "pos": {
+                        "x": 11.43,
+                        "y": 10.96
+                    },
+                    "uuid": "46ff9e3f-4f8a-54de-8cac-4e08c9b8feb1"
+                },
+                {
+                    "description": "Circle of U201 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.28,
+                        "y": 11.51
+                    },
+                    "uuid": "f54b30e0-318c-5ff8-b4b3-a3739d35c697"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1317 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of C203 on F.Silkscreen",
+                    "pos": {
+                        "x": 8.61,
+                        "y": 26.66
+                    },
+                    "uuid": "306cc7a2-de46-5ca2-99c3-d6892c6e3cb4"
+                },
+                {
+                    "description": "Reference field of C203",
+                    "pos": {
+                        "x": 9.53,
+                        "y": 25.655
+                    },
+                    "uuid": "9fab3112-3ea4-5c42-a14e-0215bc72ab02"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1317 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of C202 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.24,
+                        "y": 18.02
+                    },
+                    "uuid": "2ee37b50-2d5b-5173-b307-997622c18e93"
+                },
+                {
+                    "description": "Reference field of C202",
+                    "pos": {
+                        "x": 10.16,
+                        "y": 17.015
+                    },
+                    "uuid": "88ae06f5-371a-53d5-933d-a1e68f74f4bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of R203 on F.Silkscreen",
+                    "pos": {
+                        "x": 20.67,
+                        "y": 22.85
+                    },
+                    "uuid": "b43ccf20-eb52-5cec-a169-e0dab966e20d"
+                },
+                {
+                    "description": "Reference field of R203",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 21.845
+                    },
+                    "uuid": "ee9f2a42-f386-51ce-9833-c68933eb0412"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of R202 on F.Silkscreen",
+                    "pos": {
+                        "x": 20.67,
+                        "y": 19.8
+                    },
+                    "uuid": "528a5ac5-1c5c-563b-aef8-d1be5015137f"
+                },
+                {
+                    "description": "Reference field of R203",
+                    "pos": {
+                        "x": 21.59,
+                        "y": 21.845
+                    },
+                    "uuid": "ee9f2a42-f386-51ce-9833-c68933eb0412"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1067 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C205",
+                    "pos": {
+                        "x": 16.51,
+                        "y": 16.815
+                    },
+                    "uuid": "71150a20-7a67-54b2-82ca-10ed15f25e24"
+                },
+                {
+                    "description": "Rectangle of C205 on F.Silkscreen",
+                    "pos": {
+                        "x": 15.39,
+                        "y": 17.795
+                    },
+                    "uuid": "ce911895-31c7-5cb0-ae21-ed0cba344952"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C200",
+                    "pos": {
+                        "x": 17.78,
+                        "y": 11.935
+                    },
+                    "uuid": "273dee02-c88e-5cf3-9e62-bbd022b7b550"
+                },
+                {
+                    "description": "Rectangle of C200 on F.Silkscreen",
+                    "pos": {
+                        "x": 16.86,
+                        "y": 12.94
+                    },
+                    "uuid": "b8825bd3-01dd-5b7b-918d-bd9146a071ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C204",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 25.655
+                    },
+                    "uuid": "60311562-1023-5e4b-b6b0-5af84ba12f14"
+                },
+                {
+                    "description": "Rectangle of C204 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.69,
+                        "y": 26.66
+                    },
+                    "uuid": "ed73933b-f3c4-5b0f-b253-456982560905"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of R206 on F.Silkscreen",
+                    "pos": {
+                        "x": 15.08,
+                        "y": 22.34
+                    },
+                    "uuid": "1d015627-d028-5700-99b8-c665f9e7ed1d"
+                },
+                {
+                    "description": "Reference field of R206",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 21.335
+                    },
+                    "uuid": "d1ab4493-f22f-5afb-86a3-b2bb3dab1a5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0698 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of R207 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.69,
+                        "y": 47.23
+                    },
+                    "uuid": "9a9d00b7-8739-5c71-9e7f-a8b8854c27fa"
+                },
+                {
+                    "description": "Reference field of R208",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 49.275
+                    },
+                    "uuid": "edd1ee3a-9c7e-5507-8fec-e359f619ffb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of R207 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.69,
+                        "y": 47.23
+                    },
+                    "uuid": "9a9d00b7-8739-5c71-9e7f-a8b8854c27fa"
+                },
+                {
+                    "description": "Reference field of R207",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 46.225
+                    },
+                    "uuid": "df5a4c78-21a9-53dd-bf03-0b4d92c82308"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U202",
+                    "pos": {
+                        "x": 22.74,
+                        "y": 35.56
+                    },
+                    "uuid": "9e0107e3-38e2-5db9-a4a9-28f73303c5dc"
+                },
+                {
+                    "description": "Rectangle of U202 on F.Silkscreen",
+                    "pos": {
+                        "x": 21.76,
+                        "y": 31.69
+                    },
+                    "uuid": "ccb849f2-078f-5423-afd2-a7b723ab76de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1317 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of C206 on F.Silkscreen",
+                    "pos": {
+                        "x": 18.77,
+                        "y": 26.66
+                    },
+                    "uuid": "786d0b69-653e-5f34-b5c4-b2fb700960f1"
+                },
+                {
+                    "description": "Reference field of C206",
+                    "pos": {
+                        "x": 19.69,
+                        "y": 25.655
+                    },
+                    "uuid": "a2163108-000e-55f4-8ecc-444b87d557cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of J202 on F.Silkscreen",
+                    "pos": {
+                        "x": 22.98,
+                        "y": 56.94
+                    },
+                    "uuid": "c86163b1-eb4d-5fa3-acc6-5451ba224faf"
+                },
+                {
+                    "description": "Reference field of J202",
+                    "pos": {
+                        "x": 23.89,
+                        "y": 61.96
+                    },
+                    "uuid": "ec4c322d-71be-5f24-8f95-7e64ffda2cd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of R208 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.69,
+                        "y": 50.28
+                    },
+                    "uuid": "e69fb66f-7e48-5cfa-a495-0d00e3a71fb9"
+                },
+                {
+                    "description": "Reference field of R208",
+                    "pos": {
+                        "x": 14.61,
+                        "y": 49.275
+                    },
+                    "uuid": "edd1ee3a-9c7e-5507-8fec-e359f619ffb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1317 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C210",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 42.415
+                    },
+                    "uuid": "a67de791-69ce-5607-bac6-36875d76f0f8"
+                },
+                {
+                    "description": "Rectangle of C210 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.54,
+                        "y": 43.42
+                    },
+                    "uuid": "ac286c49-4d79-54f5-86f4-32a39fbf5d25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1317 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of C209 on F.Silkscreen",
+                    "pos": {
+                        "x": 7.97,
+                        "y": 43.42
+                    },
+                    "uuid": "2742bf71-cb08-50b6-9116-914b73f2c357"
+                },
+                {
+                    "description": "Reference field of C209",
+                    "pos": {
+                        "x": 8.89,
+                        "y": 42.415
+                    },
+                    "uuid": "d3a8f5ec-86b8-5960-aaf9-584b1583540e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of R209 on F.Silkscreen",
+                    "pos": {
+                        "x": 19.2,
+                        "y": 47.515
+                    },
+                    "uuid": "868c7f5e-c8c2-5f0a-9f09-28bb063e3ca2"
+                },
+                {
+                    "description": "Reference field of R209",
+                    "pos": {
+                        "x": 20.32,
+                        "y": 46.535
+                    },
+                    "uuid": "c68e4c31-3764-5584-a0fb-31c3cea63d07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.1067 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of C207 on F.Silkscreen",
+                    "pos": {
+                        "x": 25.3,
+                        "y": 43.195
+                    },
+                    "uuid": "b29ffafd-0816-5cc7-943c-af1816e1af9a"
+                },
+                {
+                    "description": "Reference field of C207",
+                    "pos": {
+                        "x": 26.42,
+                        "y": 42.215
+                    },
+                    "uuid": "ebf1834d-261b-5c5c-8b1b-e6d0700d7491"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C208",
+                    "pos": {
+                        "x": 22.1,
+                        "y": 42.415
+                    },
+                    "uuid": "104f0b4a-2cff-5a08-b133-703f985c834e"
+                },
+                {
+                    "description": "Rectangle of C208 on F.Silkscreen",
+                    "pos": {
+                        "x": 21.18,
+                        "y": 43.42
+                    },
+                    "uuid": "83249e7c-8c01-50f5-b8fe-bab8421230cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of J201 on F.Silkscreen",
+                    "pos": {
+                        "x": 24.01,
+                        "y": 52.19
+                    },
+                    "uuid": "77844459-b651-5704-91b9-530d4b151793"
+                },
+                {
+                    "description": "Reference field of D201",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 52.31
+                    },
+                    "uuid": "e19ffd34-51b1-507f-bb84-68b1fe63f42e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Circle of D201 on F.Silkscreen",
+                    "pos": {
+                        "x": 24.45,
+                        "y": 52.91
+                    },
+                    "uuid": "4030d5fb-4b0e-5f60-84f4-ae401fb707bd"
+                },
+                {
+                    "description": "Reference field of D201",
+                    "pos": {
+                        "x": 25.4,
+                        "y": 52.31
+                    },
+                    "uuid": "e19ffd34-51b1-507f-bb84-68b1fe63f42e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J201",
+                    "pos": {
+                        "x": 23.05,
+                        "y": 49.53
+                    },
+                    "uuid": "3af4bb74-e7bf-5fb7-a4f0-3faafdd56bc6"
+                },
+                {
+                    "description": "Rectangle of J201 on F.Silkscreen",
+                    "pos": {
+                        "x": 24.01,
+                        "y": 52.19
+                    },
+                    "uuid": "77844459-b651-5704-91b9-530d4b151793"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GALVANIC ISO BARRIER' on B.Silkscreen",
+                    "pos": {
+                        "x": 15.24,
+                        "y": 35.56
+                    },
+                    "uuid": "e91529ba-ba9f-5812-b40e-085faa3b1f2b"
+                },
+                {
+                    "description": "Segment on B.Silkscreen",
+                    "pos": {
+                        "x": 0.5,
+                        "y": 35.56
+                    },
+                    "uuid": "eaa4eced-0fdc-5265-b462-6dfedf2ee5b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

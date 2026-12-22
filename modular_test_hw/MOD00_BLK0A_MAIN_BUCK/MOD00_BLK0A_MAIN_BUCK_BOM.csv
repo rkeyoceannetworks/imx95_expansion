@@ -1,0 +1,29 @@
+Block,Ref,Value,MPN,Footprint,DNP,Description
+MOD00_BLK0A,J_HOST_L,mikroBUS+2 Left,61301011121,Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical,,"mikroBUS+2 Left Header 1x10 (L1=PG_5V_MAIN, L2=BUCK_EN, L7=3V3, L9=+5V out, L8/L10=GND)"
+MOD00_BLK0A,J_HOST_R,mikroBUS Right,61300811121,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,,"mikroBUS+2 Right Header 1x8 (R1=Opt IGN_SENSE via J13, R7=+5V out, R8=GND)"
+MOD00_BLK0A,J12,BUCK_EN 1x3,61300311121,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,Buck Enable: Open = Auto-ON (R10 to VIN); 1-2 = Host L2 Pull-Low (via D13); 2-3 = Force OFF
+MOD00_BLK0A,D13,BAT54WS,BAT54WS,Diode_SMD:D_SOD-323,,Schottky Blocking Diode (protects 3.3V host L2_RST from 24V R10 pull-up on U10.EN)
+MOD00_BLK0A,J13,IGN_TAP 1x2,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,3.3V Zener-Clamped 24V Input Presence Tap (Open = probe Pin 1; Closed = route to R1_PWM)
+MOD00_BLK0A,R11,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,,Local 100k pull-up to VCC_3V3 for open-drain PG_5V_MAIN
+MOD00_BLK0A,C18,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,Host VCC_3V3 local HF bypass cap
+MOD00_BLK0A,J11,BENCH_24V 1x2,61300211121,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,"Parallel 0.1in 9-36V Bench Supply Input Header (1=VIN+, 2=GND_SOC)"
+MOD00_BLK0A,J10,9-36V DC In,1757242,"Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",,"2-Pin 5.08mm Right-Angle Pluggable 9-36V Input Header (Phoenix MSTBA 2,5/ 2-G-5,08)"
+MOD00_BLK0A,F10,3A 60V Fuse,0451003.MRL,Fuse:Fuse_1812_4532Metric,,3A 60V Fast-Acting SMD Input Fuse (1812)
+MOD00_BLK0A,D10,SMBJ33A,SMBJ33A,Diode_SMD:D_SMB,,33V Unidirectional Input Surge TVS Diode (SMB)
+MOD00_BLK0A,D11,SS56 (60V 5A),SS56-E3/57T,Diode_SMD:D_SMC,,60V 5A Reverse-Polarity Series Schottky Diode (SMC)
+MOD00_BLK0A,R14,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,,IGN_SENSE upper divider resistor
+MOD00_BLK0A,R15,15k 1%,RC0603FR-0715KL,Resistor_SMD:R_0603_1608Metric,,IGN_SENSE lower divider resistor
+MOD00_BLK0A,D12,BZT52C3V3,BZT52C3V3-7-F,Diode_SMD:D_SOD-123,,3.3V Zener Clamp on IGN_SENSE (SOD-123)
+MOD00_BLK0A,C10,10uF 50V,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,,LMR33630 VIN ceramic input bulk cap 1 (1210)
+MOD00_BLK0A,C11,10uF 50V,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,,LMR33630 VIN ceramic input bulk cap 2 (1210)
+MOD00_BLK0A,C12,0.1uF 50V,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,,LMR33630 VIN HF ceramic bypass cap
+MOD00_BLK0A,R10,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,,LMR33630 EN auto-start pull-up to VIN_PROT
+MOD00_BLK0A,U10,LMR33630ADDAR,LMR33630ADDAR,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm,,"3.8V-36V, 3A Synchronous Step-Down Converter (400 kHz, SOIC-8-1EP)"
+MOD00_BLK0A,C13,0.1uF 50V,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,,LMR33630 BOOT-to-SW charge pump capacitor
+MOD00_BLK0A,C14,1uF 16V,GRM188R71C105KA12D,Capacitor_SMD:C_0603_1608Metric,,LMR33630 internal LDO VCC bypass cap
+MOD00_BLK0A,L10,6.8uH 4.5A,SRP6540-6R8M,Inductor_SMD:L_Bourns_SRP6540,,"6.8uH Shielded Power Inductor (4.5A Irms, Bourns SRP6540)"
+MOD00_BLK0A,R12,100k 1%,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,,5.0V feedback upper resistor (100k 1%)
+MOD00_BLK0A,R13,24.9k 1%,RC0603FR-0724K9L,Resistor_SMD:R_0603_1608Metric,,5.0V feedback lower resistor (24.9k 1%)
+MOD00_BLK0A,C15,22uF 16V,GRM21BR61C226ME44L,Capacitor_SMD:C_0805_2012Metric,,5V_MAIN output bulk capacitor 1 (0805)
+MOD00_BLK0A,C16,22uF 16V,GRM21BR61C226ME44L,Capacitor_SMD:C_0805_2012Metric,,5V_MAIN output bulk capacitor 2 (0805)
+MOD00_BLK0A,C17,0.1uF,GRM188R71E104KA01D,Capacitor_SMD:C_0603_1608Metric,,5V_MAIN HF output bypass capacitor

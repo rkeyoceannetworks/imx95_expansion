@@ -1,0 +1,525 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T12:29:54-0700",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/17d13b4c-5d32-5ad1-8f84-3a8a75f90985",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J_HOST_L [Conn_01x10]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.7112
+                            },
+                            "uuid": "a8d59b11-b7e2-5b29-82ec-a84ba0477587"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J203 [Conn_485EN]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.5588
+                            },
+                            "uuid": "f81b4ef4-2d20-5592-a2cf-5ba06e875818"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R201 [R]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.8382
+                            },
+                            "uuid": "d1529a68-663a-5ef6-bfc0-004b275c7377"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C201 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 1.016
+                            },
+                            "uuid": "278635eb-b4c4-597d-88b5-0183f31c0b61"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J_HOST_R [Conn_01x08]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.397
+                            },
+                            "uuid": "95b5fc67-327d-5b1c-876a-9ccbe84b611e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol U201 [TPS22918]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 1.27
+                            },
+                            "uuid": "3e391824-e5f2-5294-a255-a0cbb8274018"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R202 [R]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.5588
+                            },
+                            "uuid": "80943409-3152-5c94-b95d-f55d36fd2003"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R203 [R]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.7366
+                            },
+                            "uuid": "af961acf-1594-5df7-b63f-cdadb5ba59bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R204 [R]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.9144
+                            },
+                            "uuid": "6e121b2a-eb5f-5d79-84aa-c312e03c81ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C200 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 1.5494
+                            },
+                            "uuid": "840cea20-9757-59f3-949b-24be45650cb8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R205 [R]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 1.0922
+                            },
+                            "uuid": "ce4bc204-0be6-55f3-ba13-ad66208fafac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C211 [C]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.8542
+                            },
+                            "uuid": "f6b460eb-4c5a-5fd3-b6cc-9f041e50ea7f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C202 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 1.7272
+                            },
+                            "uuid": "b45dce44-58ef-5a06-bc85-c8ccffef7674"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R206 [R]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 1.27
+                            },
+                            "uuid": "0957f969-83d7-5fff-9bc2-e0093c641875"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C203 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 1.905
+                            },
+                            "uuid": "6deb392e-6567-5130-afd4-19b37dd7c784"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J204 [Conn_Iso3V3Src]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 0.5588
+                            },
+                            "uuid": "2caa8048-42b6-50fb-8519-eab571f87add"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C204 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 2.0828
+                            },
+                            "uuid": "dbdf5315-15aa-5319-8677-02450800c0d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J205 [Conn_Bench3V3Iso]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 0.8382
+                            },
+                            "uuid": "33df1255-7978-50ec-ad90-40f03d0c631c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol U202 [ADM2587E]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 1.8542
+                            },
+                            "uuid": "12af74d5-f6a8-56ea-bb51-e3343c34d1dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C207 [C]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 1.0668
+                            },
+                            "uuid": "0a4dbbfe-4ec0-504e-9e3c-67632d1ded75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C205 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 2.2606
+                            },
+                            "uuid": "b89902ee-7da7-530a-8b06-ab647d5ba4e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C208 [C]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 1.2446
+                            },
+                            "uuid": "b7873f0a-bee6-54ae-9e73-80814c33c6cc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol FB201 [FB]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 1.4224
+                            },
+                            "uuid": "6a937291-be1b-55b4-a47f-a3c897289b81"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C206 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 2.4384
+                            },
+                            "uuid": "fd62b5ae-5b1e-5f5f-9446-781e6a46acfd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C209 [C]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 1.6002
+                            },
+                            "uuid": "e8bc6363-8f61-5a90-9343-02a4f6e3cece"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol C210 [C]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 1.778
+                            },
+                            "uuid": "579987a7-6b61-5ce3-936d-ee14c0145be9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R207 [R]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 0.5588
+                            },
+                            "uuid": "f9d77e71-35b9-53e7-ada2-add82c95fe34"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R208 [R]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 0.7366
+                            },
+                            "uuid": "6a626dbd-e382-53f3-8701-d241d782f7dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R209 [R]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 0.9144
+                            },
+                            "uuid": "3a857f31-10cd-54ea-bdd3-bb28f91616f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J201 [Conn_01x02]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 1.143
+                            },
+                            "uuid": "e534956a-9fa4-54b3-94c6-4977a8687c0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R210 [R]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 1.3716
+                            },
+                            "uuid": "f5316c20-e140-5414-b1c3-e30bec8ad012"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol R211 [R]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 1.5494
+                            },
+                            "uuid": "c898c907-0b7e-53dc-9e97-f1d683af8d2b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol D201 [SM712]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 1.778
+                            },
+                            "uuid": "2d5e178f-6434-5adf-8217-6da5e11295d3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'MOD'",
+                    "items": [
+                        {
+                            "description": "Symbol J202 [MSTBA_1x03]",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 2.1082
+                            },
+                            "uuid": "24af4204-d200-5d79-8981-420c4a8e0f03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "MOD02_BLK2_RS485.kicad_sch"
+}

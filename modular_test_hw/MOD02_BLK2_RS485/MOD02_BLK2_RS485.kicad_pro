@@ -1,0 +1,125 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.25,
+        "silk_line_width": 0.12
+      },
+      "rules": {
+        "min_clearance": 0.2,
+        "min_copper_edge_clearance": 0.35,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_silk_clearance": 0.15,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.55,
+        "solder_mask_clearance": 0.0,
+        "solder_mask_min_width": 0.1
+      }
+    }
+  },
+  "meta": {
+    "filename": "MOD02_BLK2_RS485.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DOM_HOST",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DOM_485",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "netclass_assignments": {
+      "/3V3_485": "DOM_485",
+      "/3V3_EXT_485": "DOM_485",
+      "/EXPI_RS485_DE": "DOM_HOST",
+      "/EXPI_RS485_RX": "DOM_HOST",
+      "/EXPI_RS485_TX": "DOM_HOST",
+      "/GND_485": "DOM_485",
+      "/GND_SOC": "DOM_HOST",
+      "/HOST_485_EN": "DOM_HOST",
+      "/RS485_A_BUS": "DOM_485",
+      "/RS485_A_INT": "DOM_485",
+      "/RS485_B_BUS": "DOM_485",
+      "/RS485_B_INT": "DOM_485",
+      "/RS485_EN": "DOM_HOST",
+      "/TERM_485": "DOM_485",
+      "/U201_CT": "DOM_HOST",
+      "/U202_DE": "DOM_HOST",
+      "/U202_RXD": "DOM_HOST",
+      "/U202_TXD": "DOM_HOST",
+      "/VCC_3V3": "DOM_HOST",
+      "/VCC_485_SW": "DOM_HOST",
+      "/VISO_FILT": "DOM_485",
+      "/VISO_RAW": "DOM_485",
+      "unconnected-(J_HOST_L-L1_AN-Pad1)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L3_CS-Pad3)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L4_SCK-Pad4)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L5_MISO-Pad5)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L6_MOSI-Pad6)": "DOM_HOST",
+      "unconnected-(J_HOST_L-L9_5V-Pad9)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R2_INT-Pad2)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R5_SCL-Pad5)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R6_SDA-Pad6)": "DOM_HOST",
+      "unconnected-(J_HOST_R-R7_5V-Pad7)": "DOM_HOST"
+    }
+  },
+  "schematic": {
+    "drawing": {
+      "default_line_thickness": 6.0
+    }
+  }
+}
